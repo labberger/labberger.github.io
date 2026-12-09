@@ -1,0 +1,10 @@
+# Advisees whose names are bolded when they are first or second author.
+#
+# Current members (_members/*.md) and the alumni listed on the Group page
+# (group/index.md) are included automatically. Add anyone else here (visiting
+# students, co-advised students, postdocs not listed on the site), one name
+# per line, e.g.
+#
+# - Firstname Lastname
+# - Lastname FM          # PubMed form works too
+[]

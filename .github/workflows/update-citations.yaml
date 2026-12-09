@@ -21,6 +21,8 @@ permissions:
 env:
   FORCE_COLOR: true
   GOOGLE_SCHOLAR_API_KEY: ${{ secrets.GOOGLE_SCHOLAR_API_KEY }}
+  # optional, raises the PubMed rate limit
+  NCBI_API_KEY: ${{ secrets.NCBI_API_KEY }}
 
 jobs:
   update-citations:
@@ -52,6 +54,13 @@ jobs:
       - if: runner.debug == '1'
         uses: mxschmitt/action-tmate@v3
 
+      # weekly run only: propose new PubMed entries and published versions of
+      # preprints, as additions to _data/sources.yaml in a pull request
+      - name: Propose new PubMed entries
+        if: inputs.open-pr == true
+        run: python _cite/propose.py "${{ runner.temp }}/proposals.md"
+        timeout-minutes: 10
+
       - name: Build updated citations
         run: python _cite/cite.py
         timeout-minutes: 15
@@ -62,6 +71,7 @@ jobs:
         with:
           files: |
             _data/citations.yaml
+            _data/sources.yaml
 
       - name: Commit updated citations to branch
         if: |
@@ -78,7 +88,9 @@ jobs:
         uses: peter-evans/create-pull-request@v6
         with:
           branch: citation-update
-          title: Periodic citation update
+          title: Weekly publication update (review new PubMed entries)
+          commit-message: Propose new publications from PubMed
+          body-path: ${{ runner.temp }}/proposals.md
 
     outputs:
       changed: ${{ steps.changed.outputs.files_changed }}

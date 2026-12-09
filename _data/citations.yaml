@@ -1,28 +1,1229 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
+- id: doi:10.64898/2026.11.17.767212
+  title: "Breadth over Depth: Predictor-Agnostic Consensus for Improved Antibody\u2013\
+    Antigen Structure Prediction"
+  authors:
+  - '**Ullanat V**'
+  - Gupta A
+  - Li R
+  - Amengual-Rigo P
+  - Furtmann N
+  - Bryson B
+  - Berger B
+  publisher: bioRxiv [Preprint]. 2026 Nov 19:2026.11.17.767212
+  date: '2026-11-19'
+  link: https://doi.org/hcws9m
+  buttons:
+  - type: source
+    link: https://github.com/VarunUllanat/abpoolrank
+  plugin: sources.py
+  file: sources.yaml
+  pmid: '43100741'
+  label: Preprint
+- id: doi:10.64898/2026.11.10.765730
+  title: Boosting Single-Cell Methods Significantly Enhances Cell-type Classification
+  authors:
+  - Edelman D
+  - '**Kang H**'
+  - "Sch\xE4ffer DE"
+  - Aksu ED
+  - Berger B
+  publisher: bioRxiv [Preprint]. 2026 Nov 11
+  date: '2026-11-11'
+  link: https://doi.org/hcws9n
+  buttons:
+  - type: source
+    link: https://github.com/kanghelen/scBoost
+  plugin: sources.py
+  file: sources.yaml
+  label: Preprint
+- id: doi:10.1016/j.molcel.2026.09.033
+  title: Learning how single cells respond to perturbations
+  authors:
+  - Aksu ED
+  - Berger B
+  publisher: Mol Cell. 2026 Oct 15;86(20):4084-4085
+  date: '2026-10-01'
+  link: https://doi.org/hcws9p
+  plugin: sources.py
+  file: sources.yaml
+  pmid: '42880214'
+- id: doi:10.1016/j.cels.2026.101675
+  title: Foundation model reveals the shared organization of transcription and topologically
+    associating domains
+  authors:
+  - Liang H
+  - Berger B
+  - Singh R
+  publisher: Cell Syst. 2026 Sep 16;17(9):101675
+  date: '2026-09-01'
+  link: https://doi.org/hcws9q
+  preprint: doi:10.1101/2025.03.31.646349
+  buttons:
+  - type: source
+    link: https://github.com/rohitsinghlab/TADMap
+  - type: preprint
+    link: https://doi.org/10.1101/2025.03.31.646349
+  plugin: sources.py
+  file: sources.yaml
+  pmid: '42468531'
+- id: doi:10.64898/2026.08.21.746347
+  title: 'BatchRefiner: fast, significant improvement in batch integration of single-cell
+    embeddings with ensemble refinement'
+  authors:
+  - "**Sch\xE4ffer DE**"
+  - '**Kang H**'
+  - Aksu ED
+  - Edelman D
+  - Berger B
+  publisher: bioRxiv [Preprint]. 2026 Aug 26
+  date: '2026-08-26'
+  link: https://doi.org/hcws9r
+  buttons:
+  - type: source
+    link: https://github.com/schafferde/BatchRefiner
+  plugin: sources.py
+  file: sources.yaml
+  label: Preprint
+- id: doi:10.64898/2026.05.31.729018
+  title: Thousandfold Expansion Microscopy
+  authors:
+  - Hu H
+  - Krah D
+  - Ntolkeras A
+  - Chanda S
+  - Heimbrodt A
+  - Mondal M
+  - Altendorf J
+  - Jing B
+  - Berger B
+  - Shaib AH
+  - Rizzoli SO
+  - Boyden ES
+  publisher: bioRxiv [Preprint]. 2026 Jul 21:2026.05.31.729018
+  date: '2026-06-01'
+  link: https://doi.org/hcws9s
+  plugin: sources.py
+  file: sources.yaml
+  pmid: '42282583'
+  label: Preprint
+- id: doi:10.64898/2026.06.07.729267
+  title: 'Promera: a unified model for biomolecular structure prediction, filtering,
+    and design'
+  authors:
+  - '**Jing B**'
+  - '**Bafna M**'
+  - Diaz D
+  - Klivans A
+  - Berger B
+  publisher: bioRxiv [Preprint]. 2026 Jun 10:2026.06.07.729267
+  date: '2026-06-10'
+  link: https://doi.org/hcws9t
+  buttons:
+  - type: source
+    link: https://github.com/bjing2016/promera
+  plugin: sources.py
+  file: sources.yaml
+  pmid: '42327252'
+  label: Preprint
+- id: doi:10.1016/j.sbi.2026.103251
+  title: AI-based methods for simulating, sampling, and predicting protein ensembles
+  authors:
+  - '**Jing B**'
+  - Berger B
+  - Jaakkola T
+  publisher: Curr Opin Struct Biol. 2026 Jun;98:103251
+  date: '2026-06-01'
+  link: https://doi.org/hcws9v
+  plugin: sources.py
+  file: sources.yaml
+  pmid: '41932144'
+- id: doi:10.48550/arXiv.2605.31236
+  title: 'SwitchCraft: A Programmatic Framework for Designing State-Switching Proteins'
+  authors:
+  - '**Jing B**'
+  - '**Bafna M**'
+  - Parsan A
+  - Ni HM
+  - Kwabi-Addo D
+  - Bryson B
+  - Klivans A
+  - Berger B
+  publisher: arXiv [Preprint]. 2026 May 29:arXiv:2605.31236
+  date: '2026-05-29'
+  link: https://doi.org/hcws9w
+  pmid: '42244813'
+  buttons:
+  - type: source
+    link: https://github.com/bjing2016/switchcraft
+  plugin: sources.py
+  file: sources.yaml
+  label: Preprint
+- id: doi:10.48550/arXiv.2509.01038
+  title: Learning residue level protein dynamics with multiscale Gaussians
+  authors:
+  - '**Bafna M**'
+  - '**Jing B**'
+  - Berger B
+  publisher: International Conference on Learning Representations (ICLR). 2026
+  date: '2026-04-23'
+  link: https://doi.org/hcws9x
+  buttons:
+  - type: source
+    link: https://github.com/MihirBafna/dynaprot
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1609/aaai.v40i45.41158
+  title: 'Urban Incident Prediction with Graph Neural Networks: Integrating Government
+    Ratings and Crowdsourced Reports'
+  authors:
+  - Balachandar S
+  - '**Sadhuka S**'
+  - Berger B
+  - Pierson E
+  - Garg N
+  publisher: AAAI. 2026 Mar 14;40(45):38194-38204
+  date: '2026-03-14'
+  link: https://doi.org/hcws9z
+  buttons:
+  - type: source
+    link: https://github.com/sidhikabalachandar/nyc_urban_incident_model
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.64898/2026.03.15.711953
+  title: Evolutionary dynamics under phenotypic uncertainty
+  authors:
+  - Mohanty V
+  - '**Sappington A**'
+  - Shakhnovich EI
+  - Berger B
+  publisher: bioRxiv [Preprint]. 2026 Mar 16:2026.03.15.711953
+  date: '2026-03-16'
+  link: https://doi.org/hcws92
+  buttons:
+  - type: source
+    link: https://github.com/vastcollab/ProPGen
+  plugin: sources.py
+  file: sources.yaml
+  pmid: '41889861'
+  label: Preprint
+- id: doi:10.64898/2026.03.10.710948
+  title: Constrained Diffusion as a Paradigm for Evolution
+  authors:
+  - '**Lazarev D**'
+  - '**Sappington A**'
+  - Chau G
+  - Zhang R
+  - Berger B
+  publisher: bioRxiv [Preprint]. 2026 Mar 16:2026.03.10.710948
+  date: '2026-03-11'
+  link: https://doi.org/hcws93
+  buttons:
+  - type: source
+    link: https://github.com/daniel-lazarev/DiffEvol
+  plugin: sources.py
+  file: sources.yaml
+  pmid: '41889840'
+  label: Preprint
+- id: doi:10.1073/pnas.2422539123
+  title: 'Profile of David Baker, Demis Hassabis, and John Jumper: 2024 Nobel laureates
+    in Chemistry'
+  authors:
+  - Berger B
+  - Eisenberg DS
+  publisher: Proc Natl Acad Sci U S A. 2026 Mar 10;123(10):e2422539123
+  date: '2026-02-27'
+  link: https://doi.org/hcws94
+  plugin: sources.py
+  file: sources.yaml
+  pmid: '41758659'
+- id: doi:10.1084/jem.20251067
+  title: Single-cell and spatial profiling highlights TB-induced myofibroblasts as
+    drivers of lung pathology
+  authors:
+  - Mbano IM
+  - Liu N
+  - Wadsworth MH 2nd
+  - Chambers MJ
+  - Mpotje T
+  - Asowata OE
+  - Nyquist SK
+  - Nargan K
+  - Ramsuran D
+  - Karim F
+  - Hughes TK
+  - Bromley JD
+  - Krause R
+  - Naidoo T
+  - Tezera LB
+  - Reichmann MT
+  - Ganchua SK
+  - "Kl\xF8verpris HN"
+  - Dullabh KJ
+  - Madansein R
+  - Triana S
+  - Steyn AJC
+  - Berger B
+  - Marakalala MJ
+  - Pollara G
+  - Fortune SM
+  - Flynn JL
+  - Elkington PT
+  - Shalek AK
+  - Leslie A
+  publisher: J Exp Med. 2026 Mar 2;223(3)
+  date: '2026-01-05'
+  link: https://doi.org/hcpbcw
+  plugin: sources.py
+  file: sources.yaml
+  pmid: '41489684'
+- id: doi:10.1016/j.cels.2026.101540
+  title: What questions currently beyond reach do you hope systems approaches will
+    enable addressing in the next decade?
+  authors:
+  - "Klingm\xFCller U"
+  - Ramirez Flores RO
+  - Saez-Rodriguez J
+  - Picotti P
+  - Ralser M
+  - Fertig E
+  - Tang C
+  - Stumpf M
+  - Covert M
+  - Garcia-Ojalvo J
+  - Thiele I
+  - Lauffenburger D
+  - Ideker T
+  - Berger B
+  publisher: Cell Syst. 2026 Feb 18;17(2):101540
+  date: '2026-02-01'
+  link: https://doi.org/hcws95
+  plugin: sources.py
+  file: sources.yaml
+  pmid: '41713398'
+- id: doi:10.1038/s41467-025-67971-3
+  title: Learning the language of protein-protein interactions
+  authors:
+  - '**Ullanat V**'
+  - '**Jing B**'
+  - Sledzieski S
+  - Berger B
+  publisher: Nat Commun. 2026 Jan 7;17(1):1199
+  date: '2026-01-07'
+  link: https://doi.org/hcws96
+  preprint: doi:10.1101/2025.03.09.642188
+  buttons:
+  - type: source
+    link: https://github.com/VarunUllanat/mint
+  - type: preprint
+    link: https://doi.org/10.1101/2025.03.09.642188
+  plugin: sources.py
+  file: sources.yaml
+  pmid: '41501061'
+- id: doi:10.1038/s42256-026-01329-2
+  title: Generating proteins with computationally predicted functions and multiple
+    states via multimodal diffusion
+  authors:
+  - '**Jing B**'
+  - '**Sappington A**'
+  - Bafna M
+  - Shah R
+  - Tang A
+  - Krishna R
+  - Klivans A
+  - Diaz DJ
+  - Berger B
+  publisher: Nat Mach Intell. 2026;8(11):1789-1801
+  date: '2026-11-27'
+  link: https://doi.org/hcws97
+  preprint: doi:10.1101/2025.09.03.672144
+  buttons:
+  - type: source
+    link: https://github.com/bjing2016/ProDiT
+  - type: preprint
+    link: https://doi.org/10.1101/2025.09.03.672144
+  plugin: sources.py
+  file: sources.yaml
+  pmid: '43106816'
+- id: doi:10.48550/arXiv.2501.11866
+  title: Evaluating multiple models using labeled and unlabeled data
+  authors:
+  - '**Shanmugam D**'
+  - '**Sadhuka S**'
+  - Raghavan M
+  - Guttag J
+  - Berger B
+  - Pierson E
+  publisher: Adv Neural Inf Process Syst (NeurIPS). 2025;38:30612-30648
+  date: '2025-12-02'
+  link: https://doi.org/hct9xc
+  buttons:
+  - type: source
+    link: https://github.com/divyashan/SSME
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1109/focs63196.2025.00044
+  title: Efficiently Batching Unambiguous Interactive Proofs
+  authors:
+  - Berger B
+  - Goyal R
+  - Hong MM
+  - Kalai YT
+  publisher: 2025 IEEE 66th Annual Symposium on Foundations of Computer Science (FOCS).
+    2025 Dec 14:818-863
+  date: '2025-12-14'
+  link: https://doi.org/hcws98
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.48550/arXiv.2512.03109
+  title: 'E-valuator: Reliable Agent Verifiers with Sequential Hypothesis Testing'
+  authors:
+  - '**Sadhuka S**'
+  - Prinster D
+  - Fannjiang C
+  - Scalia G
+  - Berger B
+  - Regev A
+  - Wang H
+  publisher: arXiv [Preprint]. 2025:arXiv:2512.03109
+  date: '2025-12-02'
+  link: https://doi.org/hcws99
+  buttons:
+  - type: source
+    link: https://github.com/shuvom-s/e-valuator
+  plugin: sources.py
+  file: sources.yaml
+  label: Preprint
+- id: doi:10.48550/arXiv.2511.11684
+  title: A Bayesian Model for Multi-stage Censoring
+  authors:
+  - '**Sadhuka S**'
+  - Lin S
+  - Berger B
+  - Pierson E
+  publisher: arXiv [Preprint]. 2025:arXiv:2511.11684
+  date: '2025-11-14'
+  link: https://doi.org/hcwtbb
+  buttons:
+  - type: source
+    link: https://github.com/shuvom-s/funnel_model
+  plugin: sources.py
+  file: sources.yaml
+  label: Preprint
+- id: doi:10.1101/gr.281664.125
+  title: RECOMB 2025 Special Issue
+  authors:
+  - Sankararaman S
+  - Berger B
+  publisher: Genome Res. 2025 Dec;35(12):v-vi
+  date: '2025-12-01'
+  link: https://doi.org/hcwtbc
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1101/gr.280569.125
+  title: Graph-based deep reinforcement learning for haplotype assembly with Ralphi
+  authors:
+  - Battistella E
+  - Maheshwari A
+  - Ekim B
+  - Berger B
+  - Popic V
+  publisher: Genome Res. 2025 Dec 3;35(12):2617-2625
+  date: '2025-11-14'
+  link: https://doi.org/hcwtbd
+  preprint: doi:10.1101/2025.02.17.638151
+  buttons:
+  - type: source
+    link: https://github.com/PopicLab/ralphi
+  - type: preprint
+    link: https://doi.org/10.1101/2025.02.17.638151
+  plugin: sources.py
+  file: sources.yaml
+  pmid: '41238397'
+- id: doi:10.1093/bioinformatics/btaf564
+  title: Memory-efficient, accelerated protein interaction inference with blocked,
+    multi-GPU D-SCRIPT
+  authors:
+  - "**Sch\xE4ffer DE**"
+  - '**Sledzieski S**'
+  - Cowen L
+  - Berger B
+  publisher: Bioinformatics. 2025 Oct 2;41(10)
+  date: '2025-10-01'
+  link: https://doi.org/hcwtbf
+  buttons:
+  - type: source
+    link: https://github.com/samsledje/D-SCRIPT
+  plugin: sources.py
+  file: sources.yaml
+  pmid: '41075159'
+- id: doi:10.1038/s41564-025-02112-6
+  title: Learning ecosystem-scale dynamics from microbiome data with MDSINE2
+  authors:
+  - Gibson TE
+  - '**Kim Y**'
+  - Acharya S
+  - Kaplan DE
+  - DiBenedetto N
+  - Lavin R
+  - Berger B
+  - Allegretti JR
+  - Bry L
+  - Gerber GK
+  publisher: Nat Microbiol. 2025 Oct;10(10):2550-2564
+  date: '2025-09-09'
+  link: https://doi.org/hcwtbg
+  buttons:
+  - type: source
+    link: https://github.com/gerberlab/MDSINE2
+  plugin: sources.py
+  file: sources.yaml
+  pmid: '40926100'
+- title: New evolutionary dynamics emerge from phenotypic noise
+  authors:
+  - '**Sappington A**'
+  - Mohanty V
+  - Berger B
+  - Shakhnovich E
+  publisher: Bulletin of the American Physical Society [Talk]. 2025
+  label: Talk
+  date: '2025-03-16'
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1073/pnas.2506316122
+  title: Sparse autoencoders uncover biologically interpretable features in protein
+    language model representations
+  authors:
+  - '**Gujral O**'
+  - '**Bafna M**'
+  - Alm E
+  - Berger B
+  publisher: Proc Natl Acad Sci U S A. 2025 Aug 26;122(34):e2506316122
+  date: '2025-08-19'
+  link: https://doi.org/hcwtbh
+  buttons:
+  - type: source
+    link: https://github.com/onkarsg10/Rep_SAEs_PLMs
+  plugin: sources.py
+  file: sources.yaml
+  pmid: '40828027'
+- id: doi:10.1038/s41564-025-01983-z
+  title: Longitudinal profiling of low-abundance strains in microbiomes with ChronoStrain
+  authors:
+  - '**Kim Y**'
+  - Worby CJ
+  - Acharya S
+  - van Dijk LR
+  - Alfonsetti D
+  - Gromko Z
+  - Azimzadeh PN
+  - Dodson KW
+  - Gerber GK
+  - Hultgren SJ
+  - Earl AM
+  - Berger B
+  - Gibson TE
+  publisher: Nat Microbiol. 2025 May;10(5):1184-1197
+  date: '2025-05-06'
+  link: https://doi.org/hcwtbj
+  preprint: doi:10.1101/2023.01.25.525531
+  buttons:
+  - type: source
+    link: https://github.com/gibsonlab/chronostrain
+  - type: preprint
+    link: https://doi.org/10.1101/2023.01.25.525531
+  plugin: sources.py
+  file: sources.yaml
+  pmid: '40328944'
+- id: pubmed:41685295
+  title: 'Shechi: A Secure Distributed Computation Compiler Based on Multiparty Homomorphic
+    Encryption'
+  authors:
+  - "Smajlovi\u0107 H"
+  - Froelicher D
+  - Shajii A
+  - Berger B
+  - Cho H
+  - "Numanagi\u0107 I"
+  publisher: Proc (UNIX Secur Symp). 2025 Aug;2025:7703-7722
+  date: '2025-08-14'
+  link: https://www.ncbi.nlm.nih.gov/pubmed/41685295
+  buttons:
+  - type: source
+    link: https://github.com/0xTCG/sequre
+  plugin: sources.py
+  file: sources.yaml
+  pmid: '41685295'
+- id: doi:10.1038/s41588-025-02110-8
+  title: Collaborative genome-wide association analysis with cryptography
+  authors:
+  - '**Cho H**'
+  - Berger B
+  publisher: Nat Genet. 2025 Apr;57(4):780-781
+  date: '2025-04-01'
+  link: https://doi.org/hcwtbk
+  plugin: sources.py
+  file: sources.yaml
+  pmid: '40169793'
+- id: doi:10.1038/s41467-025-57148-3
+  title: Rapid and accurate prediction of protein homo-oligomer symmetry using Seq2Symm
+  authors:
+  - Kshirsagar M
+  - Meller A
+  - Humphreys IR
+  - Sledzieski S
+  - Xu Y
+  - Dodhia R
+  - Horvitz E
+  - Berger B
+  - Bowman GR
+  - Ferres JL
+  - Baker D
+  - Baek M
+  publisher: Nat Commun. 2025 Feb 27;16(1):2017
+  date: '2025-02-27'
+  link: https://doi.org/hcwtbm
+  preprint: doi:10.21203/rs.3.rs-4215086/v1
+  buttons:
+  - type: source
+    link: https://github.com/microsoft/seq2symm
+  - type: preprint
+    link: https://doi.org/10.21203/rs.3.rs-4215086/v1
+  plugin: sources.py
+  file: sources.yaml
+  pmid: '40016259'
+- id: doi:10.1101/2024.10.25.620267
+  title: Decoding the Functional Interactome of Non-Model Organisms with PHILHARMONIC
+  authors:
+  - '**Sledzieski S**'
+  - Versavel C
+  - Singh R
+  - Ocitti F
+  - Devkota K
+  - Kumar L
+  - Shpilker P
+  - Roger L
+  - Yang J
+  - Lewinski N
+  - Putnam H
+  - Klein-Seetharaman J
+  - Berger B
+  - Cowen L
+  publisher: bioRxiv [Preprint]. 2025 Aug 25:2024.10.25.620267
+  date: '2024-10-29'
+  link: https://doi.org/hcwtbn
+  buttons:
+  - type: source
+    link: https://github.com/samsledje/philharmonic
+  plugin: sources.py
+  file: sources.yaml
+  pmid: '39553947'
+  label: Preprint
+- id: doi:10.1101/gr.279057.124
+  title: Secure discovery of genetic relatives across large-scale and distributed
+    genomic data sets
+  authors:
+  - Hong MM
+  - Froelicher D
+  - Magner R
+  - Popic V
+  - Berger B
+  - Cho H
+  publisher: Genome Res. 2024 Oct 11;34(9):1312-1323
+  date: '2024-08-07'
+  link: https://doi.org/hcwtbp
+  buttons:
+  - type: source
+    link: https://github.com/froelich/sf-relate
+  plugin: sources.py
+  file: sources.yaml
+  pmid: '39111815'
+- id: doi:10.1016/j.immuni.2024.08.002
+  title: CD4+ T cells re-wire granuloma cellularity and regulatory networks to promote
+    immunomodulation following Mtb reinfection
+  authors:
+  - Bromley JD
+  - Ganchua SKC
+  - Nyquist SK
+  - Maiello P
+  - Chao M
+  - Borish HJ
+  - Rodgers M
+  - Tomko J
+  - Kracinovsky K
+  - Mugahid D
+  - Nguyen S
+  - Wang QD
+  - Rosenberg JM
+  - Klein EC
+  - Gideon HP
+  - Floyd-O'Sullivan R
+  - Berger B
+  - Scanga CA
+  - Lin PL
+  - Fortune SM
+  - Shalek AK
+  - Flynn JL
+  publisher: Immunity. 2024 Oct 8;57(10):2380-2398.e6
+  date: '2024-10-01'
+  link: https://doi.org/g9wpx4
+  preprint: doi:10.1101/2023.12.20.572669
+  buttons:
+  - type: source
+    link: https://github.com/bromleyjd/scRNA_Reinfection_CD4_Tcell_depletion
+  - type: preprint
+    link: https://doi.org/10.1101/2023.12.20.572669
+  plugin: sources.py
+  file: sources.yaml
+  pmid: '39214090'
+- id: doi:10.48550/arXiv.2409.17808
+  title: Generative Modeling of Molecular Dynamics Trajectories
+  authors:
+  - '**Jing B**'
+  - "St\xE4rk H"
+  - Jaakkola T
+  - Berger B
+  publisher: Adv Neural Inf Process Syst (NeurIPS). 2024;37:40534-40564
+  date: '2024-12-10'
+  link: https://doi.org/g82vf9
+  buttons:
+  - type: source
+    link: https://github.com/bjing2016/mdgen
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1101/gr.280036.124
+  title: 'Innovations in computational biology: RECOMB 2024 Special Issue'
+  authors:
+  - Ma J
+  - Berger B
+  publisher: Genome Res. 2024 Sep;34(9):vii-viii
+  date: '2024-09-01'
+  link: https://doi.org/hcwtbq
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1146/annurev-biodatasci-120423-120107
+  title: Privacy-Enhancing Technologies in Biomedical Data Science
+  authors:
+  - '**Cho H**'
+  - Froelicher D
+  - Dokmai N
+  - Nandi A
+  - Sadhuka S
+  - Hong MM
+  - Berger B
+  publisher: Annu Rev Biomed Data Sci. 2024 Aug;7(1):317-343
+  date: '2024-08-23'
+  link: https://doi.org/hbg374
+  plugin: sources.py
+  file: sources.yaml
+  pmid: '39178425'
+- id: doi:10.48550/arXiv.2402.05841
+  title: Dirichlet Flow Matching with Applications to DNA Sequence Design
+  authors:
+  - Stark H
+  - '**Jing B**'
+  - Wang C
+  - Corso G
+  - Berger B
+  - Barzilay R
+  - Jaakkola T
+  publisher: Proceedings of the 41st International Conference on Machine Learning
+    (ICML). 2024
+  date: '2024-07-21'
+  link: https://doi.org/hcwtbr
+  buttons:
+  - type: source
+    link: https://github.com/HannesStark/dirichlet-flow-matching
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.cels.2024.05.008
+  title: How has the AI boom impacted algorithmic biology?
+  authors:
+  - '**Singh M**'
+  - Sahinalp C
+  - Zeng J
+  - Li WV
+  - Kingsford C
+  - Zhang Q
+  - Przytycka T
+  - Welch J
+  - Ma J
+  - Berger B
+  publisher: Cell Syst. 2024 Jun 19;15(6):483-487
+  date: '2024-06-01'
+  link: https://doi.org/hcwtbs
+  plugin: sources.py
+  file: sources.yaml
+  pmid: '38901402'
+- id: doi:10.1084/jem.20230707
+  title: CD8+ lymphocytes are critical for early control of tuberculosis in macaques
+  authors:
+  - Winchell CG
+  - '**Nyquist SK**'
+  - Chao MC
+  - Maiello P
+  - Myers AJ
+  - Hopkins F
+  - Chase M
+  - Gideon HP
+  - Patel KV
+  - Bromley JD
+  - Simonson AW
+  - Floyd-O'Sullivan R
+  - Wadsworth M
+  - Rosenberg JM
+  - Uddin R
+  - Hughes T
+  - Kelly RJ
+  - Griffo J
+  - Tomko J
+  - Klein E
+  - Berger B
+  - Scanga CA
+  - Mattila J
+  - Fortune SM
+  - Shalek AK
+  - Lin PL
+  - Flynn JL
+  publisher: J Exp Med. 2023 Dec 4;220(12)
+  date: '2023-10-16'
+  link: https://doi.org/hcwtbt
+  buttons:
+  - type: source
+    link: https://github.com/ShalekLab/mTB_CD8_Depletion
+  plugin: sources.py
+  file: sources.yaml
+  pmid: '37843832'
+- id: doi:10.1145/3578360.3580275
+  title: 'Codon: A Compiler for High-Performance Pythonic Applications and DSLs'
+  authors:
+  - '**Shajii A**'
+  - Ramirez G
+  - "Smajlovi\u0107 H"
+  - Ray J
+  - Berger B
+  - Amarasinghe S
+  - "Numanagi\u0107 I"
+  publisher: Proceedings of the 32nd ACM SIGPLAN International Conference on Compiler
+    Construction. 2023 Feb 17:191-202
+  date: '2023-02-17'
+  link: https://doi.org/grxdhs
+  buttons:
+  - type: source
+    link: https://github.com/exaloop/codon
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1089/cmb.2021.0507
+  title: 'virDTL: Viral Recombination Analysis Through Phylogenetic Reconciliation
+    and Its Application to Sarbecoviruses and SARS-CoV-2'
+  authors:
+  - Zaman S
+  - '**Sledzieski S**'
+  - Berger B
+  - Wu YC
+  - Bansal MS
+  publisher: J Comput Biol. 2023 Jan;30(1):3-20
+  date: '2023-01-01'
+  link: https://doi.org/hcwtbv
+  buttons:
+  - type: source
+    link: https://github.com/suz11001/virDTL
+  plugin: sources.py
+  file: sources.yaml
+  pmid: '36125448'
+- id: doi:10.1016/j.cels.2022.09.005
+  title: "What are the keys to succeeding as a computational biologist in today\u2019\
+    s research climate?"
+  authors:
+  - Berger B
+  - Tian D
+  - Li WV
+  - El-Kebir M
+  - Tomescu AI
+  - Singh R
+  - Beerenwinkel N
+  - Li Y
+  - Boucher C
+  - Bar-Joseph Z
+  publisher: Cell Syst. 2022 Oct 19;13(10):781-785
+  date: '2022-10-01'
+  link: https://doi.org/hcwtbw
+  plugin: sources.py
+  file: sources.yaml
+  pmid: '36265464'
+- id: doi:10.3389/fimmu.2022.912038
+  title: HIV specific CD8+ TRM-like cells in tonsils express exhaustive signatures
+    in the absence of natural HIV control
+  authors:
+  - Fardoos R
+  - '**Nyquist SK**'
+  - Asowata OE
+  - Kazer SW
+  - Singh A
+  - Ngoepe A
+  - Giandhari J
+  - Mthabela N
+  - Ramjit D
+  - Singh S
+  - Karim F
+  - Buus S
+  - Anderson F
+  - Porterfield JZ
+  - Sibiya AL
+  - Bipath R
+  - Moodley K
+  - Kuhn W
+  - Berger B
+  - Nguyen S
+  - de Oliveira T
+  - Ndung'u T
+  - Goulder P
+  - Shalek AK
+  - Leslie A
+  - "Kl\xF8verpris HN"
+  publisher: Front Immunol. 2022;13:912038
+  date: '2022-10-18'
+  link: https://doi.org/hcwtbx
+  plugin: sources.py
+  file: sources.yaml
+  pmid: '36330531'
+- id: doi:10.1186/s12864-022-08867-0
+  title: Identification and characterization of the T cell receptor (TCR) repertoire
+    of the cynomolgus macaque (Macaca Fascicularis)
+  authors:
+  - Jaiswal S
+  - '**Nyquist SK**'
+  - Boyce S
+  - Jivanjee T
+  - Ibrahim S
+  - Bromley JD
+  - Gatter GJ
+  - Gideon H
+  - Patel K
+  - Ganchua SK
+  - Berger B
+  - Fortune SM
+  - Flynn JL
+  - Shalek AK
+  - Behar SM
+  publisher: BMC Genomics. 2022 Sep 12;23(1):647
+  date: '2022-09-12'
+  link: https://doi.org/hcwtbz
+  buttons:
+  - type: source
+    link: https://github.com/ShalekLab/tcrgo
+  plugin: sources.py
+  file: sources.yaml
+  pmid: '36096729'
+- id: doi:10.48550/arXiv.2210.10946
+  title: Causally-guided Regularization of Graph Attention Improves Generalizability
+  authors:
+  - '**Wu AP**'
+  - Markovich T
+  - Berger B
+  - Hammerla N
+  - Singh R
+  publisher: arXiv [Preprint]. 2022:arXiv:2210.10946
+  date: '2022-10-20'
+  link: https://doi.org/hcwtb2
+  plugin: sources.py
+  file: sources.yaml
+  label: Preprint
+- id: doi:10.1093/bioinformatics/btac258
+  title: 'Topsy-Turvy: integrating a global view into sequence-based PPI prediction'
+  authors:
+  - '**Singh R**'
+  - Devkota K
+  - Sledzieski S
+  - Berger B
+  - Cowen L
+  publisher: Bioinformatics. 2022 Jun 24;38(Suppl 1):i264-i272
+  date: '2022-06-24'
+  link: https://doi.org/gqwxx9
+  buttons:
+  - type: source
+    link: https://github.com/samsledje/D-SCRIPT
+  plugin: sources.py
+  file: sources.yaml
+  pmid: '35758793'
+- id: pubmed:41767631
+  title: Granger causal inference on DAGs identifies genomic loci regulating transcription
+  authors:
+  - '**Singh R**'
+  - '**Wu AP**'
+  - Berger B
+  publisher: Int Conf Learn Represent. 2022 Apr;2022:13087-13105
+  date: '2022-04-01'
+  link: https://www.ncbi.nlm.nih.gov/pubmed/41767631
+  buttons:
+  - type: source
+    link: https://github.com/alexw16/gridnet
+  plugin: sources.py
+  file: sources.yaml
+  pmid: '41767631'
+- id: doi:10.1038/s41467-021-25972-y
+  title: Truly privacy-preserving federated analytics for precision medicine with
+    multiparty homomorphic encryption
+  authors:
+  - Froelicher D
+  - Troncoso-Pastoriza JR
+  - Raisaro JL
+  - Cuendet MA
+  - Sousa JS
+  - Cho H
+  - Berger B
+  - Fellay J
+  - Hubaux JP
+  publisher: Nat Commun. 2021 Oct 11;12(1):5910
+  date: '2021-10-11'
+  link: https://doi.org/gm3726
+  plugin: sources.py
+  file: sources.yaml
+  pmid: '34635645'
+- id: doi:10.1109/ICCV48922.2021.00403
+  title: 'CryoDRGN2: Ab initio neural reconstruction of 3D protein structures from
+    real cryo-EM images'
+  authors:
+  - '**Zhong ED**'
+  - Lerer A
+  - Davis JH
+  - Berger B
+  publisher: 2021 IEEE/CVF International Conference on Computer Vision (ICCV). 2021
+    Oct:4046-4055
+  date: '2021-10-01'
+  link: https://doi.org/gp5nf4
+  buttons:
+  - type: source
+    link: https://github.com/ml-struct-bio/cryodrgn
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1126/science.aav0780
+  title: An engineered protein-phosphorylation toggle network with implications for
+    endogenous network discovery
+  authors:
+  - Mishra D
+  - '**Bepler T**'
+  - Teague B
+  - Berger B
+  - Broach J
+  - Weiss R
+  publisher: Science. 2021 Jul 2;373(6550)
+  date: '2021-07-02'
+  link: https://doi.org/gqssjm
+  plugin: sources.py
+  file: sources.yaml
+  pmid: '34210851'
+- id: pubmed:41958762
+  title: Multi-resolution modeling of a discrete stochastic process identifies causes
+    of cancer
+  authors:
+  - '**Yaari A**'
+  - '**Sherman M**'
+  - Priebe O
+  - Loh PR
+  - Katz B
+  - Barbu A
+  - Berger B
+  publisher: Int Conf Learn Represent. 2021 May;2021:13150-13173
+  date: '2021-05-01'
+  link: https://www.ncbi.nlm.nih.gov/pubmed/41958762
+  buttons:
+  - type: source
+    link: https://github.com/maxwellsh/DIGDriver
+  plugin: sources.py
+  file: sources.yaml
+  pmid: '41958762'
+- id: doi:10.1038/s41593-020-00766-5
+  title: Large mosaic copy number variations confer autism risk
+  authors:
+  - '**Sherman MA**'
+  - Rodin RE
+  - Genovese G
+  - Dias C
+  - Barton AR
+  - Mukamel RE
+  - Berger B
+  - Park PJ
+  - Walsh CA
+  - Loh PR
+  publisher: Nat Neurosci. 2021 Feb;24(2):197-203
+  date: '2021-01-11'
+  link: https://doi.org/gh6h8t
+  plugin: sources.py
+  file: sources.yaml
+  pmid: '33432194'
+- id: doi:10.48550/arXiv.1909.05215
+  title: Reconstructing continuous distributions of 3D protein structure from cryo-EM
+    images
+  authors:
+  - '**Zhong ED**'
+  - '**Bepler T**'
+  - Davis JH
+  - Berger B
+  publisher: International Conference on Learning Representations (ICLR). 2020
+  date: '2020-04-26'
+  link: https://doi.org/hcwtb3
+  buttons:
+  - type: source
+    link: https://github.com/ml-struct-bio/cryodrgn
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.48550/arXiv.1909.11663
+  title: Explicitly disentangling image content from translation and rotation with
+    spatial-VAE
+  authors:
+  - '**Bepler T**'
+  - '**Zhong ED**'
+  - Kelley K
+  - Brignole E
+  - Berger B
+  publisher: Adv Neural Inf Process Syst (NeurIPS). 2019;32
+  date: '2019-12-08'
+  link: https://doi.org/hcwtb4
+  buttons:
+  - type: source
+    link: https://github.com/tbepler/spatial-VAE
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1145/3360551
+  title: 'Seq: a high-performance language for bioinformatics'
+  authors:
+  - '**Shajii A**'
+  - "**Numanagi\u0107 I**"
+  - Baghdadi R
+  - Berger B
+  - Amarasinghe S
+  publisher: Proc ACM Program Lang. 2019 Oct;3:1-29
+  date: '2019-10-10'
+  link: https://doi.org/ggh8rv
+  buttons:
+  - type: source
+    link: https://github.com/seq-lang/seq
+  plugin: sources.py
+  file: sources.yaml
+  pmid: '35775031'
+- id: doi:10.1016/j.cels.2019.05.003
+  title: Geometric Sketching Compactly Summarizes the Single-Cell Transcriptomic Landscape
+  authors:
+  - '**Hie B**'
+  - '**Cho H**'
+  - DeMeo B
+  - Bryson B
+  - Berger B
+  publisher: Cell Syst. 2019 Jun 26;8(6):483-493.e7
+  date: '2019-06-01'
+  link: https://doi.org/ggrskv
+  buttons:
+  - type: source
+    link: https://github.com/brianhie/geosketch
+  plugin: sources.py
+  file: sources.yaml
+  pmid: '31176620'
+- id: doi:10.1038/s41587-019-0113-3
+  title: Efficient integration of heterogeneous single-cell transcriptomes using Scanorama
+  authors:
+  - '**Hie B**'
+  - Bryson B
+  - Berger B
+  publisher: Nat Biotechnol. 2019 Jun;37(6):685-691
+  date: '2019-05-06'
+  link: https://doi.org/gf9psf
+  buttons:
+  - type: source
+    link: https://github.com/brianhie/scanorama
+  plugin: sources.py
+  file: sources.yaml
+  pmid: '31061482'
+- id: pubmed:41768824
+  title: Learning protein sequence embeddings using information from structure
+  authors:
+  - '**Bepler T**'
+  - Berger B
+  publisher: Int Conf Learn Represent. 2019 May;2019:3162-3178
+  date: '2019-05-01'
+  link: https://www.ncbi.nlm.nih.gov/pubmed/41768824
+  buttons:
+  - type: source
+    link: https://github.com/tbepler/protein-sequence-embedding-iclr2019
+  plugin: sources.py
+  file: sources.yaml
+  pmid: '41768824'
+- id: pubmed:32832915
+  title: Large-Margin Classification in Hyperbolic Space
+  authors:
+  - '**Cho H**'
+  - '**DeMeo B**'
+  - Peng J
+  - Berger B
+  publisher: Proc Mach Learn Res. 2019 Apr;89:1832-1840
+  date: '2019-04-01'
+  link: https://www.ncbi.nlm.nih.gov/pubmed/32832915
+  buttons:
+  - type: source
+    link: https://github.com/hhcho/hyplinear
+  plugin: sources.py
+  file: sources.yaml
+  pmid: '32832915'
+- id: pubmed:30963078
+  title: Protecting Genomic Data Privacy with Probabilistic Modeling
+  authors:
+  - '**Simmons S**'
+  - Berger B
+  - Sahinalp C
+  publisher: Pac Symp Biocomput. 2019;24:403-414
+  date: '2019-01-01'
+  link: https://www.ncbi.nlm.nih.gov/pubmed/30963078
+  plugin: sources.py
+  file: sources.yaml
+  pmid: '30963078'
+- id: doi:10.1093/bioinformatics/bty611
+  title: Metagenomic binning through low-density hashing
+  authors:
+  - Luo Y
+  - '**Yu YW**'
+  - Zeng J
+  - Berger B
+  - Peng J
+  publisher: Bioinformatics. 2019 Jan 15;35(2):219-226
+  date: '2019-01-15'
+  link: https://doi.org/gdvsqs
+  buttons:
+  - type: source
+    link: https://github.com/yunwilliamyu/opal
+  plugin: sources.py
+  file: sources.yaml
+  pmid: '30010790'
 - id: doi:10.1073/pnas.2405840121
   title: Democratizing protein language models with parameter-efficient fine-tuning
   authors:
-  - Samuel Sledzieski
-  - Meghana Kshirsagar
-  - Minkyung Baek
-  - Rahul Dodhia
-  - Juan Lavista Ferres
-  - Bonnie Berger
-  publisher: Proceedings of the National Academy of Sciences
+  - '**Sledzieski S**'
+  - Kshirsagar M
+  - Baek M
+  - Dodhia R
+  - Lavista Ferres J
+  - Berger B
+  publisher: Proc Natl Acad Sci U S A. 2024 Jun 25;121(26):e2405840121
   date: '2024-06-20'
   link: https://doi.org/gt4bjq
+  preprint: doi:10.1101/2023.11.09.566187
+  buttons:
+  - type: source
+    link: https://github.com/microsoft/peft_proteomics
+  - type: preprint
+    link: https://doi.org/10.1101/2023.11.09.566187
   plugin: sources.py
   file: sources.yaml
+  pmid: '38900798'
 - id: doi:10.1038/s41596-024-00991-3
   title: 'Scanorama: integrating large and diverse single-cell transcriptomic datasets'
   authors:
-  - Brian L. Hie
-  - Soochi Kim
-  - Thomas A. Rando
-  - Bryan Bryson
-  - Bonnie Berger
-  publisher: Nature Protocols
+  - '**Hie BL**'
+  - Kim S
+  - Rando TA
+  - Bryson B
+  - Berger B
+  publisher: Nat Protoc. 2024 Aug;19(8):2283-2297
   date: '2024-06-06'
   link: https://doi.org/gt2mn9
   buttons:
@@ -30,45 +1231,55 @@
     link: https://github.com/brianhie/scanorama
   plugin: sources.py
   file: sources.yaml
+  pmid: '38844552'
 - id: doi:10.1016/j.cels.2024.04.005
   title: Causal gene regulatory analysis with RNA velocity reveals an interplay between
     slow and fast transcription factors
   authors:
-  - Rohit Singh
-  - Alexander P. Wu
-  - Anish Mudide
-  - Bonnie Berger
-  publisher: Cell Systems
+  - '**Singh R**'
+  - '**Wu AP**'
+  - Mudide A
+  - Berger B
+  publisher: Cell Syst. 2024 May 15;15(5):462-474.e5
   date: '2024-05-01'
   link: https://doi.org/gt2mpb
+  preprint: doi:10.1101/2022.10.18.512766
+  buttons:
+  - type: source
+    link: https://github.com/rs239/velorama
+  - type: preprint
+    link: https://doi.org/10.1101/2022.10.18.512766
   plugin: sources.py
   file: sources.yaml
+  pmid: '38754366'
 - id: doi:10.1007/978-1-0716-3989-4_19
-  title: "Secure Discovery of\_Genetic Relatives Across Large-Scale and\_Distributed\
-    \ Genomic Datasets"
+  title: Secure Discovery of Genetic Relatives Across Large-Scale and Distributed
+    Genomic Datasets
   authors:
-  - Matthew M. Hong
-  - David Froelicher
-  - Ricky Magner
-  - Victoria Popic
-  - Bonnie Berger
-  - Hyunghoon Cho
-  publisher: Lecture Notes in Computer Science
-  date: '2024-01-01'
+  - Hong MM
+  - Froelicher D
+  - Magner R
+  - Popic V
+  - Berger B
+  - Cho H
+  publisher: Res Comput Mol Biol. 2024 Apr-May;14758:308-313
+  date: '2024-04-01'
   link: https://doi.org/gt2mpc
   buttons:
   - type: source
     link: https://github.com/froelich/sf-relate
   plugin: sources.py
   file: sources.yaml
+  pmid: '39027313'
 - id: doi:10.48550/arXiv.2402.04845
   title: AlphaFold Meets Flow Matching for Generating Protein Ensembles
   authors:
-  - Bowen Jing
-  - Bonnie Berger
-  - Tommi Jaakkola
-  publisher: arXiv
-  date: '2024-01-01'
+  - '**Jing B**'
+  - Berger B
+  - Jaakkola T
+  publisher: Proceedings of the 41st International Conference on Machine Learning
+    (ICML). 2024
+  date: '2024-07-21'
   link: https://doi.org/gt2mpd
   buttons:
   - type: source
@@ -78,11 +1289,11 @@
 - id: doi:10.48550/arXiv.2312.04323
   title: Equivariant Scalar Fields for Molecular Docking with Fast Fourier Transforms
   authors:
-  - Bowen Jing
-  - Tommi Jaakkola
-  - Bonnie Berger
-  publisher: arXiv
-  date: '2023-01-01'
+  - '**Jing B**'
+  - Jaakkola T
+  - Berger B
+  publisher: International Conference on Learning Representations (ICLR). 2024
+  date: '2024-05-07'
   link: https://doi.org/gt2rm4
   buttons:
   - type: source
@@ -93,12 +1304,12 @@
   title: "TT3D: Leveraging precomputed protein 3D sequence models to predict protein\u2013\
     protein interactions"
   authors:
-  - Samuel Sledzieski
-  - Kapil Devkota
-  - Rohit Singh
-  - Lenore Cowen
-  - Bonnie Berger
-  publisher: Bioinformatics
+  - '**Sledzieski S**'
+  - Devkota K
+  - Singh R
+  - Cowen L
+  - Berger B
+  publisher: Bioinformatics. 2023 Nov 1;39(11)
   date: '2023-10-28'
   link: https://doi.org/gt2rm6
   buttons:
@@ -106,13 +1317,14 @@
     link: https://github.com/samsledje/D-SCRIPT
   plugin: sources.py
   file: sources.yaml
+  pmid: '37897686'
 - title: Scalable Multimer Structure Prediction using Diffusion Models
   authors:
-  - Peter Pao-Huang
-  - Bowen Jing
-  - Bonnie Berger
-  publisher: NeurIPS 2023 AI for Science Workshop
-  date: '2021-10-28'
+  - '**Pao-Huang P**'
+  - '**Jing B**'
+  - Berger B
+  publisher: NeurIPS 2023 AI for Science Workshop. 2023
+  date: '2023-12-15'
   link: https://openreview.net/forum?id=SV6mT8iSFP
   plugin: sources.py
   file: sources.yaml
@@ -120,9 +1332,9 @@
   title: 'SCA: recovering single-cell heterogeneity through information-based dimensionality
     reduction'
   authors:
-  - Benjamin DeMeo
-  - Bonnie Berger
-  publisher: Genome Biology
+  - '**DeMeo B**'
+  - Berger B
+  publisher: Genome Biol. 2023 Aug 25;24(1):195
   date: '2023-08-25'
   link: https://doi.org/gtx2cc
   buttons:
@@ -130,45 +1342,54 @@
     link: https://github.com/bendemeo/shannonca
   plugin: sources.py
   file: sources.yaml
+  pmid: '37626411'
 - id: doi:10.1093/nar/gkad464
   title: 'sfkit: a web-based toolkit for secure and federated genomic analysis'
   authors:
-  - Simon Mendelsohn
-  - David Froelicher
-  - Denis Loginov
-  - David Bernick
-  - Bonnie Berger
-  - Hyunghoon Cho
-  publisher: Nucleic Acids Research
+  - '**Mendelsohn S**'
+  - Froelicher D
+  - Loginov D
+  - Bernick D
+  - Berger B
+  - Cho H
+  publisher: Nucleic Acids Res. 2023 Jul 5;51(W1):W535-W541
   date: '2023-05-29'
   link: https://doi.org/gs456s
+  buttons:
+  - type: source
+    link: https://github.com/hcholab/sfkit
   plugin: sources.py
   file: sources.yaml
+  pmid: '37246709'
 - id: doi:10.1101/gr.277679.123
   title: Efficient mapping of accurate long reads in minimizer space with mapquik
   authors:
-  - "Bari\u015F Ekim"
-  - Kristoffer Sahlin
-  - Paul Medvedev
-  - Bonnie Berger
-  - Rayan Chikhi
-  publisher: Genome Research
+  - '**Ekim B**'
+  - Sahlin K
+  - Medvedev P
+  - Berger B
+  - Chikhi R
+  publisher: Genome Res. 2023 Jul;33(7):1188-1197
   date: '2023-06-30'
   link: https://doi.org/gsswfb
+  preprint: doi:10.1101/2022.12.23.521809
   buttons:
   - type: source
     link: https://github.com/ekimb/mapquik
+  - type: preprint
+    link: https://doi.org/10.1101/2022.12.23.521809
   plugin: sources.py
   file: sources.yaml
+  pmid: '37399256'
 - id: doi:10.1101/gr.277699.123
   title: Assessing transcriptomic reidentification risks using discriminative sequence
     models
   authors:
-  - Shuvom Sadhuka
-  - Daniel Fridman
-  - Bonnie Berger
-  - Hyunghoon Cho
-  publisher: Genome Research
+  - '**Sadhuka S**'
+  - Fridman D
+  - Berger B
+  - Cho H
+  publisher: Genome Res. 2023 Jul;33(7):1101-1112
   date: '2023-08-04'
   link: https://doi.org/gt2rm7
   buttons:
@@ -176,128 +1397,151 @@
     link: https://github.com/shuvom-s/DSM
   plugin: sources.py
   file: sources.yaml
+  pmid: '37541758'
 - id: doi:10.1073/pnas.2220778120
   title: Contrastive learning in protein language space predicts interactions between
     drugs and protein targets
   authors:
-  - Rohit Singh
-  - Samuel Sledzieski
-  - Bryan Bryson
-  - Lenore Cowen
-  - Bonnie Berger
-  publisher: Proceedings of the National Academy of Sciences
+  - '**Singh R**'
+  - '**Sledzieski S**'
+  - Bryson B
+  - Cowen L
+  - Berger B
+  publisher: Proc Natl Acad Sci U S A. 2023 Jun 13;120(24):e2220778120
   date: '2023-06-08'
   link: https://doi.org/gsbv4h
+  preprint: doi:10.1101/2022.12.06.519374
   buttons:
   - type: source
     link: https://github.com/samsledje/ConPLex_dev
+  - type: source
+    link: https://github.com/samsledje/ConPLex
+  - type: preprint
+    link: https://doi.org/10.1101/2022.12.06.519374
   plugin: sources.py
   file: sources.yaml
+  pmid: '37289807'
 - id: doi:10.1109/SP46215.2023.10179350
   title: Scalable and Privacy-Preserving Federated Principal Component Analysis
   authors:
-  - David Froelicher
-  - Hyunghoon Cho
-  - Manaswitha Edupalli
-  - Joao Sa Sousa
-  - Jean-Philippe Bossuat
-  - Apostolos Pyrgelis
-  - Juan R. Troncoso-Pastoriza
-  - Bonnie Berger
-  - Jean-Pierre Hubaux
-  publisher: 2023 IEEE Symposium on Security and Privacy (SP)
+  - Froelicher D
+  - '**Cho H**'
+  - Edupalli M
+  - Sousa JS
+  - Bossuat JP
+  - Pyrgelis A
+  - Troncoso-Pastoriza JR
+  - Berger B
+  - Hubaux JP
+  publisher: Proc IEEE Symp Secur Priv. 2023 May;2023:1908-1925
   date: '2023-05-01'
   link: https://doi.org/gt2wt9
   plugin: sources.py
   file: sources.yaml
-- id: doi:10.1101/2023.04.26.538476
-  title: Learning the Language of Antibody Hypervariability
+  pmid: '38665901'
+- id: doi:10.1073/pnas.2418918121
+  title: Learning the language of antibody hypervariability
   authors:
-  - Rohit Singh
-  - Chiho Im
-  - Yu Qiu
-  - Brian Mackness
-  - Abhinav Gupta
-  - Taylor Sorenson
-  - Samuel Sledzieski
-  - Lena Erlach
-  - Maria Wendt
-  - Yves Fomekong Nanfack
-  - Bryan Bryson
-  - Bonnie Berger
-  publisher: openRxiv
-  date: '2023-04-28'
-  link: https://doi.org/gt2wvb
+  - '**Singh R**'
+  - '**Im C**'
+  - Qiu Y
+  - Mackness B
+  - Gupta A
+  - Joren T
+  - Sledzieski S
+  - Erlach L
+  - Wendt M
+  - Fomekong Nanfack Y
+  - Bryson B
+  - Berger B
+  publisher: Proc Natl Acad Sci U S A. 2025 Jan 7;122(1):e2418918121
+  date: '2024-12-30'
+  link: https://doi.org/g8xjnk
+  preprint: doi:10.1101/2023.04.26.538476
   buttons:
   - type: source
     link: https://github.com/rs239/ablm
+  - type: preprint
+    link: https://doi.org/10.1101/2023.04.26.538476
   plugin: sources.py
   file: sources.yaml
+  pmid: '39793083'
 - id: doi:10.48550/arXiv.2304.02198
   title: 'EigenFold: Generative Protein Structure Prediction with Diffusion Models'
   authors:
-  - Bowen Jing
-  - Ezra Erives
-  - Peter Pao-Huang
-  - Gabriele Corso
-  - Bonnie Berger
-  - Tommi Jaakkola
-  publisher: arXiv
-  date: '2023-01-01'
+  - '**Jing B**'
+  - Erives E
+  - Pao-Huang P
+  - Corso G
+  - Berger B
+  - Jaakkola T
+  publisher: arXiv [Preprint]. 2023 Apr 5:arXiv:2304.02198
+  date: '2023-04-05'
   link: https://doi.org/gt2wvc
+  pmid: '37064532'
   buttons:
   - type: source
     link: https://github.com/bjing2016/EigenFold
   plugin: sources.py
   file: sources.yaml
+  label: Preprint
 - id: doi:10.1038/s41576-022-00551-z
   title: Navigating bottlenecks and trade-offs in genomic data analysis
   authors:
-  - Bonnie Berger
-  - Yun William Yu
-  publisher: Nature Reviews Genetics
+  - Berger B
+  - '**Yu YW**'
+  publisher: Nat Rev Genet. 2023 Apr;24(4):235-250
   date: '2022-12-07'
   link: https://doi.org/gt2wvd
   plugin: sources.py
   file: sources.yaml
-- id: doi:10.1101/2023.03.02.530529
+  pmid: '36476810'
+- id: doi:10.1038/s41467-025-61337-5
   title: Unveiling causal regulatory mechanisms through cell-state parallax
   authors:
-  - Alexander Po-Yen Wu
-  - Rohit Singh
-  - Christopher Walsh
-  - Bonnie Berger
-  publisher: openRxiv
-  date: '2023-03-03'
-  link: https://doi.org/gt2wvf
+  - '**Wu AP**'
+  - '**Singh R**'
+  - Walsh CA
+  - Berger B
+  publisher: Nat Commun. 2025 Aug 29;16(1):8096
+  date: '2025-08-29'
+  link: https://doi.org/hcwtb5
+  preprint: doi:10.1101/2023.03.02.530529
   buttons:
   - type: source
     link: https://github.com/alexw16/gridnet
+  - type: preprint
+    link: https://doi.org/10.1101/2023.03.02.530529
   plugin: sources.py
   file: sources.yaml
+  pmid: '40883263'
 - id: doi:10.1038/s41596-022-00763-x
   title: Uncovering structural ensembles from single-particle cryo-EM data using cryoDRGN
   authors:
-  - Laurel F. Kinman
-  - Barrett M. Powell
-  - Ellen D. Zhong
-  - Bonnie Berger
-  - Joseph H. Davis
-  publisher: Nature Protocols
+  - Kinman LF
+  - Powell BM
+  - Zhong ED
+  - Berger B
+  - Davis JH
+  publisher: Nat Protoc. 2023 Feb;18(2):319-339
   date: '2022-11-14'
   link: https://doi.org/gtj2d4
+  buttons:
+  - type: source
+    link: https://github.com/ml-struct-bio/cryodrgn
   plugin: sources.py
   file: sources.yaml
+  pmid: '36376590'
 - id: doi:10.1186/s13059-022-02841-5
   title: 'Sequre: a high-performance framework for secure multiparty computation enables
     biomedical data sharing'
   authors:
-  - "Haris Smajlovi\u0107"
-  - Ariya Shajii
-  - Bonnie Berger
-  - Hyunghoon Cho
-  - "Ibrahim Numanagi\u0107"
-  publisher: Genome Biology
+  - "Smajlovi\u0107 H"
+  - '**Shajii A**'
+  - Berger B
+  - Cho H
+  - "Numanagi\u0107 I"
+  publisher: Genome Biol. 2023 Jan 11;24(1):5
   date: '2023-01-11'
   link: https://doi.org/gt2wvg
   buttons:
@@ -305,48 +1549,38 @@
     link: https://github.com/0xTCG/sequre
   plugin: sources.py
   file: sources.yaml
-- id: doi:10.1101/2022.12.06.519374
-  title: Learning the Drug-Target Interaction Lexicon
+  pmid: '36631897'
+- id: doi:10.1038/s41588-025-02109-1
+  title: Secure and federated genome-wide association studies for biobank-scale datasets
   authors:
-  - Rohit Singh
-  - Samuel Sledzieski
-  - Lenore Cowen
-  - Bonnie Berger
-  publisher: openRxiv
-  date: '2022-12-10'
-  link: https://doi.org/gsbx5w
-  buttons:
-  - type: source
-    link: https://github.com/samsledje/ConPLex
-  plugin: sources.py
-  file: sources.yaml
-- id: doi:10.1101/2022.11.30.518537
-  title: Secure and Federated Genome-Wide Association Studies for Biobank-Scale Datasets
-  authors:
-  - Hyunghoon Cho
-  - David Froelicher
-  - Jeffrey Chen
-  - Manaswitha Edupalli
-  - Apostolos Pyrgelis
-  - Juan R. Troncoso-Pastoriza
-  - Jean-Pierre Hubaux
-  - Bonnie Berger
-  publisher: openRxiv
-  date: '2022-12-02'
-  link: https://doi.org/gt23gb
+  - '**Cho H**'
+  - Froelicher D
+  - Chen J
+  - Edupalli M
+  - Pyrgelis A
+  - Troncoso-Pastoriza JR
+  - Hubaux JP
+  - Berger B
+  publisher: Nat Genet. 2025 Apr;57(4):809-814
+  date: '2025-02-24'
+  link: https://doi.org/g86w2d
+  preprint: doi:10.1101/2022.11.30.518537
   buttons:
   - type: source
     link: https://github.com/hhcho/sfgwas
+  - type: preprint
+    link: https://doi.org/10.1101/2022.11.30.518537
   plugin: sources.py
   file: sources.yaml
+  pmid: '39994472'
 - id: doi:10.1101/2022.11.03.515086
   title: Contrasting drugs from decoys
   authors:
-  - Samuel Sledzieski
-  - Rohit Singh
-  - Lenore Cowen
-  - Bonnie Berger
-  publisher: openRxiv
+  - '**Sledzieski S**'
+  - '**Singh R**'
+  - Cowen L
+  - Berger B
+  publisher: bioRxiv [Preprint]. 2022 Nov 4
   date: '2022-11-04'
   link: https://doi.org/gt23gc
   buttons:
@@ -354,28 +1588,33 @@
     link: https://zenodo.org/records/7127229
   plugin: sources.py
   file: sources.yaml
+  label: Preprint
 - id: doi:10.1101/2022.11.03.515084
   title: Adapting protein language models for rapid DTI prediction
   authors:
-  - Samuel Sledzieski
-  - Rohit Singh
-  - Lenore Cowen
-  - Bonnie Berger
-  publisher: openRxiv
+  - '**Sledzieski S**'
+  - '**Singh R**'
+  - Cowen L
+  - Berger B
+  publisher: bioRxiv [Preprint]. 2022 Nov 4
   date: '2022-11-04'
   link: https://doi.org/gsbx6d
+  buttons:
+  - type: source
+    link: https://github.com/samsledje/ConPLex
   plugin: sources.py
   file: sources.yaml
+  label: Preprint
 - id: doi:10.1038/s41587-022-01353-8
   title: Genome-wide mapping of somatic mutation rates uncovers drivers of cancer
   authors:
-  - Maxwell A. Sherman
-  - Adam U. Yaari
-  - Oliver Priebe
-  - Felix Dietlein
-  - Po-Ru Loh
-  - Bonnie Berger
-  publisher: Nature Biotechnology
+  - '**Sherman MA**'
+  - '**Yaari AU**'
+  - Priebe O
+  - Dietlein F
+  - Loh PR
+  - Berger B
+  publisher: Nat Biotechnol. 2022 Nov;40(11):1634-1643
   date: '2022-06-20'
   link: https://doi.org/gr899x
   buttons:
@@ -383,63 +1622,72 @@
     link: https://github.com/maxwellsh/DIGDriver
   plugin: sources.py
   file: sources.yaml
+  pmid: '35726091'
 - id: doi:10.1017/S1431927622005062
   title: 'CryoDRGN2: Ab Initio Neural Reconstruction of Dynamic Protein Complexes'
   authors:
-  - Ellen D Zhong
-  - Adam Lerer
-  - Joseph H Davis
-  - Bonnie Berger
-  publisher: Microscopy and Microanalysis
+  - '**Zhong ED**'
+  - Lerer A
+  - Davis JH
+  - Berger B
+  publisher: Microscopy and Microanalysis. 2022 Aug 1;28(S1):1216-1217
   date: '2022-08-01'
   link: https://doi.org/gt3qz6
+  buttons:
+  - type: source
+    link: https://github.com/ml-struct-bio/cryodrgn
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.1101/2022.06.27.497786
   title: Prioritizing transcription factor perturbations from single-cell transcriptomics
   authors:
-  - Rohit Singh
-  - Joshua Shing Shun Li
-  - Sudhir Gopal Tattikota
-  - Yifang Liu
-  - Jun Xu
-  - Yanhui Hu
-  - Norbert Perrimon
-  - Bonnie Berger
-  publisher: openRxiv
+  - '**Singh R**'
+  - Li JSS
+  - Tattikota SG
+  - Liu Y
+  - Xu J
+  - Hu Y
+  - Perrimon N
+  - Berger B
+  publisher: bioRxiv [Preprint]. 2022 Jun 30
   date: '2022-06-30'
   link: https://doi.org/gsz83n
+  buttons:
+  - type: source
+    link: https://github.com/rs239/haystack
   plugin: sources.py
   file: sources.yaml
+  label: Preprint
 - id: doi:10.1101/2022.05.20.492837
   title: Secure and federated linear mixed model association tests
   authors:
-  - Jeffrey Chen
-  - Manaswitha Edupalli
-  - Bonnie Berger
-  - Hyunghoon Cho
-  publisher: openRxiv
+  - '**Chen J**'
+  - Edupalli M
+  - Berger B
+  - Cho H
+  publisher: bioRxiv [Preprint]. 2022 May 24
   date: '2022-05-24'
   link: https://doi.org/gt3qz7
   plugin: sources.py
   file: sources.yaml
+  label: Preprint
 - id: doi:10.1073/pnas.2121720119
   title: Cellular and transcriptional diversity over the course of human lactation
   authors:
-  - Sarah K. Nyquist
-  - Patricia Gao
-  - Tessa K. J. Haining
-  - Michael R. Retchin
-  - Yarden Golan
-  - Riley S. Drake
-  - Kellie Kolb
-  - Benjamin E. Mead
-  - Nadav Ahituv
-  - Micaela E. Martinez
-  - Alex K. Shalek
-  - Bonnie Berger
-  - Brittany A. Goods
-  publisher: Proceedings of the National Academy of Sciences
+  - '**Nyquist SK**'
+  - Gao P
+  - Haining TKJ
+  - Retchin MR
+  - Golan Y
+  - Drake RS
+  - Kolb K
+  - Mead BE
+  - Ahituv N
+  - Martinez ME
+  - Shalek AK
+  - Berger B
+  - Goods BA
+  publisher: Proc Natl Acad Sci U S A. 2022 Apr 12;119(15):e2121720119
   date: '2022-04-04'
   link: https://doi.org/gr24s2
   buttons:
@@ -447,26 +1695,27 @@
     link: https://github.com/ShalekLab/MIT_Milk_Study
   plugin: sources.py
   file: sources.yaml
+  pmid: '35377806'
 - id: doi:10.1073/pnas.2122954119
   title: Deep learning guided optimization of human antibody against SARS-CoV-2 variants
     with broad neutralization
   authors:
-  - Sisi Shan
-  - Shitong Luo
-  - Ziqing Yang
-  - Junxian Hong
-  - Yufeng Su
-  - Fan Ding
-  - Lili Fu
-  - Chenyu Li
-  - Peng Chen
-  - Jianzhu Ma
-  - Xuanling Shi
-  - Qi Zhang
-  - Bonnie Berger
-  - Linqi Zhang
-  - Jian Peng
-  publisher: Proceedings of the National Academy of Sciences
+  - Shan S
+  - Luo S
+  - Yang Z
+  - Hong J
+  - Su Y
+  - Ding F
+  - Fu L
+  - Li C
+  - Chen P
+  - Ma J
+  - Shi X
+  - Zhang Q
+  - Berger B
+  - Zhang L
+  - Peng J
+  publisher: Proc Natl Acad Sci U S A. 2022 Mar 15;119(11):e2122954119
   date: '2022-03-01'
   link: https://doi.org/gr4294
   buttons:
@@ -474,12 +1723,13 @@
     link: https://github.com/HeliXonProtein/binding-ddg-predictor
   plugin: sources.py
   file: sources.yaml
+  pmid: '35238654'
 - id: doi:10.1101/2021.10.28.466333
   title: Deciphering the species-level structure of topologically associating domains
   authors:
-  - Rohit Singh
-  - Bonnie Berger
-  publisher: openRxiv
+  - '**Singh R**'
+  - Berger B
+  publisher: bioRxiv [Preprint]. 2021 Oct 29
   date: '2021-10-29'
   link: https://doi.org/gt3qz8
   buttons:
@@ -487,15 +1737,16 @@
     link: https://cb.csail.mit.edu/cb/tadmap/
   plugin: sources.py
   file: sources.yaml
+  label: Preprint
 - id: doi:10.1016/j.cels.2021.08.010
   title: D-SCRIPT translates genome to phenome with sequence-based, structure-aware,
     genome-scale predictions of protein-protein interactions
   authors:
-  - Samuel Sledzieski
-  - Rohit Singh
-  - Lenore Cowen
-  - Bonnie Berger
-  publisher: Cell Systems
+  - '**Sledzieski S**'
+  - '**Singh R**'
+  - Cowen L
+  - Berger B
+  publisher: Cell Syst. 2021 Oct 20;12(10):969-982.e6
   date: '2021-10-01'
   link: https://doi.org/gt3qz9
   buttons:
@@ -503,14 +1754,15 @@
     link: https://dscript.csail.mit.edu/
   plugin: sources.py
   file: sources.yaml
+  pmid: '34536380'
 - id: doi:10.1016/j.cels.2021.08.009
   title: 'Minimizer-space de Bruijn graphs: Whole-genome assembly of long reads in
     minutes on a personal computer'
   authors:
-  - "Bar\u0131\u015F Ekim"
-  - Bonnie Berger
-  - Rayan Chikhi
-  publisher: Cell Systems
+  - '**Ekim B**'
+  - Berger B
+  - Chikhi R
+  publisher: Cell Syst. 2021 Oct 20;12(10):958-968.e6
   date: '2021-10-01'
   link: https://doi.org/gmtsjc
   buttons:
@@ -518,16 +1770,17 @@
     link: https://github.com/ekimb/rust-mdbg
   plugin: sources.py
   file: sources.yaml
+  pmid: '34525345'
 - id: doi:10.1038/s41587-021-00985-6
   title: A Python-based programming language for high-performance computational genomics
   authors:
-  - Ariya Shajii
-  - "Ibrahim Numanagi\u0107"
-  - Alexander T. Leighton
-  - Haley Greenyer
-  - Saman Amarasinghe
-  - Bonnie Berger
-  publisher: Nature Biotechnology
+  - '**Shajii A**'
+  - "**Numanagi\u0107 I**"
+  - Leighton AT
+  - Greenyer H
+  - Amarasinghe S
+  - Berger B
+  publisher: Nat Biotechnol. 2021 Sep;39(9):1062-1064
   date: '2021-07-19'
   link: https://doi.org/gk8hdc
   buttons:
@@ -535,27 +1788,29 @@
     link: https://seq-lang.org/
   plugin: sources.py
   file: sources.yaml
+  pmid: '34282326'
 - id: doi:10.48550/arXiv.2107.01331
   title: Exploring generative atomic models in cryo-EM reconstruction
   authors:
-  - Ellen D. Zhong
-  - Adam Lerer
-  - Joseph H. Davis
-  - Bonnie Berger
-  publisher: arXiv
-  date: '2021-01-01'
+  - '**Zhong ED**'
+  - Lerer A
+  - Davis JH
+  - Berger B
+  publisher: arXiv [Preprint]. 2021:arXiv:2107.01331
+  date: '2021-07-02'
   link: https://doi.org/gt3q2b
   plugin: sources.py
   file: sources.yaml
+  label: Preprint
 - id: doi:10.1093/bioinformatics/btab269
   title: Bayesian information sharing enhances detection of regulatory associations
     in rare cell types
   authors:
-  - Alexander P Wu
-  - Jian Peng
-  - Bonnie Berger
-  - Hyunghoon Cho
-  publisher: Bioinformatics
+  - '**Wu AP**'
+  - Peng J
+  - Berger B
+  - Cho H
+  publisher: Bioinformatics. 2021 Jul 12;37(Suppl_1):i349-i357
   date: '2021-07-01'
   link: https://doi.org/gt3q2c
   buttons:
@@ -563,12 +1818,13 @@
     link: https://github.com/alexw16/sharenet
   plugin: sources.py
   file: sources.yaml
+  pmid: '34252956'
 - id: doi:10.1016/j.cels.2021.05.017
   title: 'Learning the protein language: Evolution, structure, and function'
   authors:
-  - Tristan Bepler
-  - Bonnie Berger
-  publisher: Cell Systems
+  - '**Bepler T**'
+  - Berger B
+  publisher: Cell Syst. 2021 Jun 16;12(6):654-669.e3
   date: '2021-06-01'
   link: https://doi.org/gqbqpp
   buttons:
@@ -576,14 +1832,15 @@
     link: https://github.com/tbepler/prose.
   plugin: sources.py
   file: sources.yaml
+  pmid: '34139171'
 - id: doi:10.1038/s41587-020-00801-7
   title: Assessing single-cell transcriptomic variability through density-preserving
     data visualization
   authors:
-  - Ashwin Narayan
-  - Bonnie Berger
-  - Hyunghoon Cho
-  publisher: Nature Biotechnology
+  - '**Narayan A**'
+  - Berger B
+  - Cho H
+  publisher: Nat Biotechnol. 2021 Jun;39(6):765-774
   date: '2021-01-18'
   link: https://doi.org/ghw86n
   buttons:
@@ -591,15 +1848,16 @@
     link: https://cb.csail.mit.edu/cb/densvis/
   plugin: sources.py
   file: sources.yaml
+  pmid: '33462509'
 - id: doi:10.1186/s13059-021-02313-2
   title: 'Schema: metric learning enables interpretable synthesis of heterogeneous
     single-cell modalities'
   authors:
-  - Rohit Singh
-  - Brian L. Hie
-  - Ashwin Narayan
-  - Bonnie Berger
-  publisher: Genome Biology
+  - '**Singh R**'
+  - '**Hie BL**'
+  - Narayan A
+  - Berger B
+  publisher: Genome Biol. 2021 May 3;22(1):131
   date: '2021-05-03'
   link: https://doi.org/gjzh4x
   buttons:
@@ -607,15 +1865,16 @@
     link: https://github.com/rs239/schema
   plugin: sources.py
   file: sources.yaml
+  pmid: '33941239'
 - id: doi:10.1038/s41592-020-01049-4
   title: 'CryoDRGN: reconstruction of heterogeneous cryo-EM structures using neural
     networks'
   authors:
-  - Ellen D. Zhong
-  - Tristan Bepler
-  - Bonnie Berger
-  - Joseph H. Davis
-  publisher: Nature Methods
+  - '**Zhong ED**'
+  - '**Bepler T**'
+  - Berger B
+  - Davis JH
+  publisher: Nat Methods. 2021 Feb;18(2):176-185
   date: '2021-02-01'
   link: https://doi.org/gjv8x8
   buttons:
@@ -623,14 +1882,15 @@
     link: https://www.github.com/zhonge/cryodrgn_empiar
   plugin: sources.py
   file: sources.yaml
+  pmid: '33542510'
 - id: doi:10.1126/science.abd7331
   title: Learning the language of viral evolution and escape
   authors:
-  - Brian Hie
-  - Ellen D. Zhong
-  - Bonnie Berger
-  - Bryan Bryson
-  publisher: Science
+  - '**Hie B**'
+  - '**Zhong ED**'
+  - Berger B
+  - Bryson B
+  publisher: Science. 2021 Jan 15;371(6526):284-288
   date: '2021-01-15'
   link: https://doi.org/ghtbcv
   buttons:
@@ -638,14 +1898,15 @@
     link: https://github.com/brianhie/viral-mutation
   plugin: sources.py
   file: sources.yaml
+  pmid: '33446556'
 - id: doi:10.1186/s13059-020-1933-7
   title: Carnelian uncovers hidden functional patterns across diverse study populations
     from whole metagenome sequencing reads
   authors:
-  - Sumaiya Nazeen
-  - Yun William Yu
-  - Bonnie Berger
-  publisher: Genome Biology
+  - '**Nazeen S**'
+  - '**Yu YW**'
+  - Berger B
+  publisher: Genome Biol. 2020 Feb 24;21(1):47
   date: '2020-02-24'
   link: https://doi.org/grxx6p
   buttons:
@@ -653,14 +1914,15 @@
     link: https://github.com/snz20/carnelian/
   plugin: sources.py
   file: sources.yaml
+  pmid: '32093762'
 - id: doi:10.1016/j.cels.2020.09.007
   title: Leveraging Uncertainty in Machine Learning Accelerates Biological Discovery
     and Design
   authors:
-  - Brian Hie
-  - Bryan D. Bryson
-  - Bonnie Berger
-  publisher: Cell Systems
+  - '**Hie B**'
+  - Bryson BD
+  - Berger B
+  publisher: Cell Syst. 2020 Nov 18;11(5):461-477.e9
   date: '2020-11-01'
   link: https://doi.org/ghtbsx
   buttons:
@@ -668,14 +1930,15 @@
     link: https://github.com/brianhie/uncertainty
   plugin: sources.py
   file: sources.yaml
+  pmid: '33065027'
 - id: doi:10.1038/s41467-020-18952-1
   title: 'Topaz-Denoise: general deep denoising models for cryoEM and cryoET'
   authors:
-  - Tristan Bepler
-  - Kotaro Kelley
-  - Alex J. Noble
-  - Bonnie Berger
-  publisher: Nature Communications
+  - '**Bepler T**'
+  - Kelley K
+  - Noble AJ
+  - Berger B
+  publisher: Nat Commun. 2020 Oct 15;11(1):5208
   date: '2020-10-15'
   link: https://doi.org/gh68fb
   buttons:
@@ -683,19 +1946,20 @@
     link: https://github.com/tbepler/topaz
   plugin: sources.py
   file: sources.yaml
+  pmid: '33060581'
 - id: doi:10.1038/s41467-020-18320-z
   title: Improved haplotype inference by exploiting long-range linking and allelic
     imbalance in RNA-seq datasets
   authors:
-  - Emily Berger
-  - Deniz Yorukoglu
-  - Lillian Zhang
-  - Sarah K. Nyquist
-  - Alex K. Shalek
-  - Manolis Kellis
-  - "Ibrahim Numanagi\u0107"
-  - Bonnie Berger
-  publisher: Nature Communications
+  - Berger E
+  - '**Yorukoglu D**'
+  - Zhang L
+  - Nyquist SK
+  - Shalek AK
+  - Kellis M
+  - "Numanagi\u0107 I"
+  - Berger B
+  publisher: Nat Commun. 2020 Sep 16;11(1):4662
   date: '2020-09-16'
   link: https://doi.org/ghwm2g
   buttons:
@@ -703,39 +1967,40 @@
     link: https://github.com/0xTCG/haptreex
   plugin: sources.py
   file: sources.yaml
+  pmid: '32938926'
 - id: doi:10.1146/annurev-biodatasci-012220-100601
   title: Computational Methods for Single-Cell RNA Sequencing
   authors:
-  - Brian Hie
-  - Joshua Peters
-  - Sarah K. Nyquist
-  - Alex K. Shalek
-  - Bonnie Berger
-  - Bryan D. Bryson
-  publisher: Annual Review of Biomedical Data Science
+  - '**Hie B**'
+  - Peters J
+  - Nyquist SK
+  - Shalek AK
+  - Berger B
+  - Bryson BD
+  publisher: Annu. Rev. Biomed. Data Sci. 2020 Jul 20;3(1):339-364
   date: '2020-07-20'
   link: https://doi.org/ghqcdg
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.1093/bioinformatics/btz864
-  title: "Meta-analysis of\n                    <i>Caenorhabditis elegans</i>\n  \
-    \                  single-cell developmental data reveals multi-frequency oscillation\
-    \ in gene activation"
+  title: Meta-analysis of Caenorhabditis elegans single-cell developmental data reveals
+    multi-frequency oscillation in gene activation
   authors:
-  - Luke A D Hutchison
-  - Bonnie Berger
-  - Isaac S Kohane
-  publisher: Bioinformatics
+  - '**Hutchison LAD**'
+  - Berger B
+  - Kohane IS
+  publisher: Bioinformatics. 2020 Jul 1;36(13):4047-4057
   date: '2019-12-20'
   link: https://doi.org/gt4bjr
   plugin: sources.py
   file: sources.yaml
+  pmid: '31860066'
 - id: doi:10.1093/bioinformatics/btaa408
   title: 'Hopper: a mathematically optimal algorithm for sketching biological data'
   authors:
-  - Benjamin DeMeo
-  - Bonnie Berger
-  publisher: Bioinformatics
+  - '**DeMeo B**'
+  - Berger B
+  publisher: Bioinformatics. 2020 Jul 1;36(Suppl_1):i236-i241
   date: '2020-07-01'
   link: https://doi.org/gg5sxt
   buttons:
@@ -743,26 +2008,28 @@
     link: https://github.com/bendemeo/hopper
   plugin: sources.py
   file: sources.yaml
+  pmid: '32657375'
 - id: doi:10.1109/TIT.2020.2996543
   title: Levenshtein Distance, Sequence Comparison and Biological Database Search
   authors:
-  - Bonnie Berger
-  - Michael S. Waterman
-  - Yun William Yu
-  publisher: IEEE Transactions on Information Theory
+  - Berger B
+  - Waterman MS
+  - Yu YW
+  publisher: IEEE Trans Inf Theory. 2021 Jun;67(6):3287-3294
   date: '2021-06-01'
   link: https://doi.org/gt4bjs
   plugin: sources.py
   file: sources.yaml
+  pmid: '34257466'
 - id: doi:10.1016/j.cels.2020.03.006
   title: Privacy-Preserving Biomedical Database Queries with Optimal Privacy-Utility
     Trade-Offs
   authors:
-  - Hyunghoon Cho
-  - Sean Simmons
-  - Ryan Kim
-  - Bonnie Berger
-  publisher: Cell Systems
+  - '**Cho H**'
+  - '**Simmons S**'
+  - Kim R
+  - Berger B
+  publisher: Cell Syst. 2020 May 20;10(5):408-416.e9
   date: '2020-05-01'
   link: https://doi.org/gsw6n3
   buttons:
@@ -770,28 +2037,30 @@
     link: https://github.com/hhcho/priv-query
   plugin: sources.py
   file: sources.yaml
+  pmid: '32359425'
 - id: doi:10.1007/978-3-030-45257-5_3
   title: A Randomized Parallel Algorithm for Efficiently Finding Near-Optimal Universal
     Hitting Sets
   authors:
-  - "Bar\u0131\u015F Ekim"
-  - Bonnie Berger
-  - Yaron Orenstein
-  publisher: Lecture Notes in Computer Science
-  date: '2020-01-01'
+  - '**Ekim B**'
+  - Berger B
+  - Orenstein Y
+  publisher: Res Comput Mol Biol. 2020 May;12074:37-53
+  date: '2020-05-01'
   link: https://doi.org/gt4bjt
   buttons:
   - type: source
     link: http://pasha.csail.mit.edu/
   plugin: sources.py
   file: sources.yaml
+  pmid: '38835399'
 - title: Learning mutational semantics
   authors:
-  - Brian Hie
-  - Ellen Zhong
-  - Bryan Bryson
-  - Bonnie Berger
-  publisher: Advances in Neural Information Processing Systems
+  - '**Hie B**'
+  - '**Zhong E**'
+  - Bryson B
+  - Berger B
+  publisher: Adv Neural Inf Process Syst (NeurIPS). 2020;33:9109-9121
   date: '2020-12-12'
   link: https://proceedings.neurips.cc/paper/2020/hash/6754e06e46dfa419d5afe3c9781cecad-Abstract.html
   buttons:
@@ -802,25 +2071,26 @@
 - id: doi:10.1186/s13059-019-1741-0
   title: Emerging technologies towards enhancing privacy in genomic data sharing
   authors:
-  - Bonnie Berger
-  - Hyunghoon Cho
-  publisher: Genome Biology
+  - Berger B
+  - '**Cho H**'
+  publisher: Genome Biol. 2019 Jul 2;20(1):128
   date: '2019-07-02'
   link: https://doi.org/gkc6jb
   plugin: sources.py
   file: sources.yaml
+  pmid: '31262363'
 - id: doi:10.1038/s41592-019-0575-8
   title: Positive-unlabeled convolutional neural networks for particle picking in
     cryo-electron micrographs
   authors:
-  - Tristan Bepler
-  - Andrew Morin
-  - Micah Rapp
-  - Julia Brasch
-  - Lawrence Shapiro
-  - Alex J. Noble
-  - Bonnie Berger
-  publisher: Nature Methods
+  - '**Bepler T**'
+  - Morin A
+  - Rapp M
+  - Brasch J
+  - Shapiro L
+  - Noble AJ
+  - Berger B
+  publisher: Nat Methods. 2019 Nov;16(11):1153-1160
   date: '2019-10-07'
   link: https://doi.org/ggcpps
   buttons:
@@ -828,3 +2098,4 @@
     link: https://cb.csail.mit.edu/cb/topaz/
   plugin: sources.py
   file: sources.yaml
+  pmid: '31591578'

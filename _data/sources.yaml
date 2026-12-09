@@ -1,5 +1,408 @@
+# Publications shown on the Research page.
+#
+# How to add an entry (it appears on the site after the next build):
+#   - A paper or preprint with a DOI:     - id: doi:10.1038/s41467-025-67971-3
+#   - Something indexed only on PubMed:   - id: pubmed:41767631
+#   - Anything else (talks, posters, workshop papers): write it out with
+#     title, authors (PubMed style, e.g. "Berger B"), publisher, date, link.
+# Citations are formatted PubMed-style automatically, and lab members/alumni
+# who are first or second author are bolded (see _cite/advisees.yaml).
+#
+# Optional fields:
+#   label: Preprint | Talk | Poster   shown after the venue, e.g. "bioRxiv [Preprint]".
+#                                      Preprints (bioRxiv, medRxiv, arXiv, ...) are
+#                                      detected automatically.
+#   preprint: doi:10.1101/...         when a preprint is published, change the id to
+#                                      the published DOI and keep the preprint here;
+#                                      the site shows a "Preprint" link button.
+#   publisher: ...                    override the venue text, e.g. for an arXiv
+#                                      paper that appeared at a conference.
+#   buttons: [{type: source, link: https://github.com/...}]
+#   remove: true                      hide an entry (also stops the weekly PubMed
+#                                      check from proposing it again).
+#
+# A weekly workflow (.github/workflows/on-schedule.yaml) checks PubMed and opens
+# a pull request that adds new entries to the end of this file for review.
+
+# ---------------------------------------------------------------------------
+# 2026
+# ---------------------------------------------------------------------------
+
+# Ullanat 2026
+- id: doi:10.64898/2026.11.17.767212
+  buttons:
+    - type: source
+      link: https://github.com/VarunUllanat/abpoolrank
+
+# Edelman 2026
+- id: doi:10.64898/2026.11.10.765730
+  buttons:
+    - type: source
+      link: https://github.com/kanghelen/scBoost
+
+# Aksu 2026
+- id: doi:10.1016/j.molcel.2026.09.033
+
+# Liang 2026
+- id: doi:10.1016/j.cels.2026.101675
+  preprint: doi:10.1101/2025.03.31.646349
+  buttons:
+    - type: source
+      link: https://github.com/rohitsinghlab/TADMap
+
+# BatchRefiner, Schaffer 2026
+- id: doi:10.64898/2026.08.21.746347
+  buttons:
+    - type: source
+      link: https://github.com/schafferde/BatchRefiner
+
+# Hu 2026
+- id: doi:10.64898/2026.05.31.729018
+
+# Promera, Jing 2026
+- id: doi:10.64898/2026.06.07.729267
+  buttons:
+    - type: source
+      link: https://github.com/bjing2016/promera
+
+# Jing 2026 (review)
+- id: doi:10.1016/j.sbi.2026.103251
+
+# SwitchCraft, Jing 2026
+- id: doi:10.48550/arXiv.2605.31236
+  pmid: 42244813
+  buttons:
+    - type: source
+      link: https://github.com/bjing2016/switchcraft
+
+# Bafna 2026 (ICLR)
+- id: doi:10.48550/arXiv.2509.01038
+  publisher: International Conference on Learning Representations (ICLR). 2026
+  date: 2026-04-23
+  buttons:
+    - type: source
+      link: https://github.com/MihirBafna/dynaprot
+
+# Balachandar 2026 (AAAI)
+- id: doi:10.1609/aaai.v40i45.41158
+  buttons:
+    - type: source
+      link: https://github.com/sidhikabalachandar/nyc_urban_incident_model
+
+# Mohanty 2026
+- id: doi:10.64898/2026.03.15.711953
+  buttons:
+    - type: source
+      link: https://github.com/vastcollab/ProPGen
+
+# Lazarev 2026
+- id: doi:10.64898/2026.03.10.710948
+  buttons:
+    - type: source
+      link: https://github.com/daniel-lazarev/DiffEvol
+
+# Berger 2026
+- id: doi:10.1073/pnas.2422539123
+
+# Mbano 2026
+- id: doi:10.1084/jem.20251067
+
+# Klingmuller 2026
+- id: doi:10.1016/j.cels.2026.101540
+
+# PPI language model, Ullanat 2026
+- id: doi:10.1038/s41467-025-67971-3
+  preprint: doi:10.1101/2025.03.09.642188
+  buttons:
+    - type: source
+      link: https://github.com/VarunUllanat/mint
+
+# Jing 2026 (Nat Mach Intell)
+- id: doi:10.1038/s42256-026-01329-2
+  preprint: doi:10.1101/2025.09.03.672144
+  buttons:
+    - type: source
+      link: https://github.com/bjing2016/ProDiT
+
+# ---------------------------------------------------------------------------
+# 2025
+# ---------------------------------------------------------------------------
+
+# Shanmugam 2025 (NeurIPS)
+- id: doi:10.48550/arXiv.2501.11866
+  publisher: Adv Neural Inf Process Syst (NeurIPS). 2025;38:30612-30648
+  date: 2025-12-02
+  buttons:
+    - type: source
+      link: https://github.com/divyashan/SSME
+
+# Berger 2025 (FOCS)
+- id: doi:10.1109/focs63196.2025.00044
+
+# E-valuator, Sadhuka 2025
+- id: doi:10.48550/arXiv.2512.03109
+  date: 2025-12-02
+  buttons:
+    - type: source
+      link: https://github.com/shuvom-s/e-valuator
+
+# Sadhuka 2025
+- id: doi:10.48550/arXiv.2511.11684
+  date: 2025-11-14
+  buttons:
+    - type: source
+      link: https://github.com/shuvom-s/funnel_model
+
+# RECOMB 2025 special issue, Sankararaman 2025
+- id: doi:10.1101/gr.281664.125
+
+# Ralphi, Battistella 2025
+- id: doi:10.1101/gr.280569.125
+  preprint: doi:10.1101/2025.02.17.638151
+  buttons:
+    - type: source
+      link: https://github.com/PopicLab/ralphi
+
+# blocked multi-GPU D-SCRIPT, Schaffer 2025
+- id: doi:10.1093/bioinformatics/btaf564
+  buttons:
+    - type: source
+      link: https://github.com/samsledje/D-SCRIPT
+
+# MDSINE2, Gibson 2025
+- id: doi:10.1038/s41564-025-02112-6
+  buttons:
+    - type: source
+      link: https://github.com/gerberlab/MDSINE2
+
+# Sappington 2025 (talk)
+- title: New evolutionary dynamics emerge from phenotypic noise
+  authors:
+    - Sappington A
+    - Mohanty V
+    - Berger B
+    - Shakhnovich E
+  publisher: Bulletin of the American Physical Society. 2025
+  label: Talk
+  date: 2025-03-16
+
+# Sparse autoencoders, Gujral 2025
+- id: doi:10.1073/pnas.2506316122
+  buttons:
+    - type: source
+      link: https://github.com/onkarsg10/Rep_SAEs_PLMs
+
+# ChronoStrain, Kim 2025
+- id: doi:10.1038/s41564-025-01983-z
+  preprint: doi:10.1101/2023.01.25.525531
+  buttons:
+    - type: source
+      link: https://github.com/gibsonlab/chronostrain
+
+# Shechi, Smajlovic 2025 (USENIX Security)
+- id: pubmed:41685295
+  buttons:
+    - type: source
+      link: https://github.com/0xTCG/sequre
+
+# Cho 2025 (research briefing)
+- id: doi:10.1038/s41588-025-02110-8
+  authors:
+    - Cho H
+    - Berger B
+
+# Seq2Symm, Kshirsagar 2025
+- id: doi:10.1038/s41467-025-57148-3
+  preprint: doi:10.21203/rs.3.rs-4215086/v1
+  buttons:
+    - type: source
+      link: https://github.com/microsoft/seq2symm
+
+# ---------------------------------------------------------------------------
+# 2024
+# ---------------------------------------------------------------------------
+
+# PHILHARMONIC, Sledzieski 2024
+- id: doi:10.1101/2024.10.25.620267
+  buttons:
+    - type: source
+      link: https://github.com/samsledje/philharmonic
+
+# Hong 2024 (Genome Research)
+- id: doi:10.1101/gr.279057.124
+  buttons:
+    - type: source
+      link: https://github.com/froelich/sf-relate
+
+# Bromley 2024
+- id: doi:10.1016/j.immuni.2024.08.002
+  preprint: doi:10.1101/2023.12.20.572669
+  buttons:
+    - type: source
+      link: https://github.com/bromleyjd/scRNA_Reinfection_CD4_Tcell_depletion
+
+# MDGen, Jing 2024 (NeurIPS)
+- id: doi:10.48550/arXiv.2409.17808
+  publisher: Adv Neural Inf Process Syst (NeurIPS). 2024;37:40534-40564
+  date: 2024-12-10
+  buttons:
+    - type: source
+      link: https://github.com/bjing2016/mdgen
+
+# RECOMB 2024 special issue, Ma 2024
+- id: doi:10.1101/gr.280036.124
+
+# Cho 2024 (review)
+- id: doi:10.1146/annurev-biodatasci-120423-120107
+
+# Dirichlet flow matching, Stark 2024 (ICML)
+- id: doi:10.48550/arXiv.2402.05841
+  publisher: Proceedings of the 41st International Conference on Machine Learning (ICML). 2024
+  date: 2024-07-21
+  buttons:
+    - type: source
+      link: https://github.com/HannesStark/dirichlet-flow-matching
+
+# Singh 2024
+- id: doi:10.1016/j.cels.2024.05.008
+
+# ---------------------------------------------------------------------------
+# Earlier work missing from the previous list (2019-2023)
+# ---------------------------------------------------------------------------
+
+# Winchell 2023
+- id: doi:10.1084/jem.20230707
+  buttons:
+    - type: source
+      link: https://github.com/ShalekLab/mTB_CD8_Depletion
+
+# Codon, Shajii 2023
+- id: doi:10.1145/3578360.3580275
+  buttons:
+    - type: source
+      link: https://github.com/exaloop/codon
+
+# virDTL, Zaman 2023
+- id: doi:10.1089/cmb.2021.0507
+  buttons:
+    - type: source
+      link: https://github.com/suz11001/virDTL
+
+# What are the keys to succeeding, Berger 2022
+- id: doi:10.1016/j.cels.2022.09.005
+
+# Fardoos 2022
+- id: doi:10.3389/fimmu.2022.912038
+
+# Jaiswal 2022
+- id: doi:10.1186/s12864-022-08867-0
+  buttons:
+    - type: source
+      link: https://github.com/ShalekLab/tcrgo
+
+# Wu 2022
+- id: doi:10.48550/arXiv.2210.10946
+  date: 2022-10-20
+
+# Topsy-Turvy, Singh 2022
+- id: doi:10.1093/bioinformatics/btac258
+  buttons:
+    - type: source
+      link: https://github.com/samsledje/D-SCRIPT
+
+# Granger causal inference on DAGs, Singh 2022 (ICLR)
+- id: pubmed:41767631
+  buttons:
+    - type: source
+      link: https://github.com/alexw16/gridnet
+
+# Froelicher 2021
+- id: doi:10.1038/s41467-021-25972-y
+
+# CryoDRGN2, Zhong 2021 (ICCV)
+- id: doi:10.1109/ICCV48922.2021.00403
+  buttons:
+    - type: source
+      link: https://github.com/ml-struct-bio/cryodrgn
+
+# Mishra 2021
+- id: doi:10.1126/science.aav0780
+
+# Yaari 2021 (ICLR)
+- id: pubmed:41958762
+  buttons:
+    - type: source
+      link: https://github.com/maxwellsh/DIGDriver
+
+# Sherman 2021
+- id: doi:10.1038/s41593-020-00766-5
+
+# CryoDRGN, Zhong 2020 (ICLR)
+- id: doi:10.48550/arXiv.1909.05215
+  publisher: International Conference on Learning Representations (ICLR). 2020
+  date: 2020-04-26
+  buttons:
+    - type: source
+      link: https://github.com/ml-struct-bio/cryodrgn
+
+# spatial-VAE, Bepler 2019 (NeurIPS)
+- id: doi:10.48550/arXiv.1909.11663
+  publisher: Adv Neural Inf Process Syst (NeurIPS). 2019;32
+  date: 2019-12-08
+  buttons:
+    - type: source
+      link: https://github.com/tbepler/spatial-VAE
+
+# Seq, Shajii 2019
+- id: doi:10.1145/3360551
+  buttons:
+    - type: source
+      link: https://github.com/seq-lang/seq
+
+# Geometric sketching, Hie 2019
+- id: doi:10.1016/j.cels.2019.05.003
+  buttons:
+    - type: source
+      link: https://github.com/brianhie/geosketch
+
+# Scanorama, Hie 2019
+- id: doi:10.1038/s41587-019-0113-3
+  buttons:
+    - type: source
+      link: https://github.com/brianhie/scanorama
+
+# Bepler 2019 (ICLR)
+- id: pubmed:41768824
+  buttons:
+    - type: source
+      link: https://github.com/tbepler/protein-sequence-embedding-iclr2019
+
+# Cho 2019 (AISTATS)
+- id: pubmed:32832915
+  buttons:
+    - type: source
+      link: https://github.com/hhcho/hyplinear
+
+# Simmons 2019 (PSB)
+- id: pubmed:30963078
+
+# Luo 2019
+- id: doi:10.1093/bioinformatics/bty611
+  date: 2019-01-15
+  buttons:
+    - type: source
+      link: https://github.com/yunwilliamyu/opal
+
+# ---------------------------------------------------------------------------
+# Previously listed
+# ---------------------------------------------------------------------------
+
 # Sledzieski 2024
 - id: doi:10.1073/pnas.2405840121
+  preprint: doi:10.1101/2023.11.09.566187
+  buttons:
+    - type: source
+      link: https://github.com/microsoft/peft_proteomics
 
 # Scanorama, Hie 2024
 - id: doi:10.1038/s41596-024-00991-3
@@ -9,6 +412,10 @@
 
 # Singh 2024
 - id: doi:10.1016/j.cels.2024.04.005
+  preprint: doi:10.1101/2022.10.18.512766
+  buttons:
+    - type: source
+      link: https://github.com/rs239/velorama
 
 # Hong 2024
 - id: doi:10.1007/978-1-0716-3989-4_19
@@ -18,12 +425,16 @@
 
 # AlphaFlow, Jing 2024
 - id: doi:10.48550/arXiv.2402.04845
+  publisher: Proceedings of the 41st International Conference on Machine Learning (ICML). 2024
+  date: 2024-07-21
   buttons:
     - type: source
       link: https://github.com/bjing2016/alphaflow
 
-# Jing 2023
+# Jing 2024 (ICLR)
 - id: doi:10.48550/arXiv.2312.04323
+  publisher: International Conference on Learning Representations (ICLR). 2024
+  date: 2024-05-07
   buttons:
     - type: source
       link: https://github.com/bjing2016/scalar-fields
@@ -40,8 +451,8 @@
     - Peter Pao-Huang
     - Bowen Jing
     - Bonnie Berger
-  publisher: NeurIPS 2023 AI for Science Workshop
-  date: 2021-10-28
+  publisher: NeurIPS 2023 AI for Science Workshop. 2023
+  date: 2023-12-15
   link: https://openreview.net/forum?id=SV6mT8iSFP
 
 # SCA, DeMeo 2023
@@ -52,9 +463,13 @@
 
 # sfkit, Mendelsohn 2023
 - id: doi:10.1093/nar/gkad464
+  buttons:
+    - type: source
+      link: https://github.com/hcholab/sfkit
 
 # mapquik, Ekim 2023
 - id: doi:10.1101/gr.277679.123
+  preprint: doi:10.1101/2022.12.23.521809
   buttons:
     - type: source
       link: https://github.com/ekimb/mapquik
@@ -67,21 +482,26 @@
 
 # Singh 2023
 - id: doi:10.1073/pnas.2220778120
+  preprint: doi:10.1101/2022.12.06.519374
   buttons:
     - type: source
       link: https://github.com/samsledje/ConPLex_dev
+    - type: source
+      link: https://github.com/samsledje/ConPLex
 
 # Froelicher 2023
 - id: doi:10.1109/SP46215.2023.10179350
 
-# AbMAP, Singh 2023
-- id: doi:10.1101/2023.04.26.538476
+# AbMAP, Singh 2025 (preprint 2023)
+- id: doi:10.1073/pnas.2418918121
+  preprint: doi:10.1101/2023.04.26.538476
   buttons:
     - type: source
       link: https://github.com/rs239/ablm
 
 # EigenFold, Jing 2023
 - id: doi:10.48550/arXiv.2304.02198
+  pmid: 37064532
   buttons:
     - type: source
       link: https://github.com/bjing2016/EigenFold
@@ -89,14 +509,18 @@
 # review, Berger 2023
 - id: doi:10.1038/s41576-022-00551-z
 
-# GrID-Net, Wu 2023
-- id: doi:10.1101/2023.03.02.530529
+# GrID-Net, Wu 2025 (preprint 2023)
+- id: doi:10.1038/s41467-025-61337-5
+  preprint: doi:10.1101/2023.03.02.530529
   buttons:
     - type: source
       link: https://github.com/alexw16/gridnet
 
 # Kinman 2023
 - id: doi:10.1038/s41596-022-00763-x
+  buttons:
+    - type: source
+      link: https://github.com/ml-struct-bio/cryodrgn
 
 # sequre, Smajlovic 2023
 - id: doi:10.1186/s13059-022-02841-5
@@ -104,14 +528,9 @@
     - type: source
       link: https://github.com/0xTCG/sequre
 
-# ConPLex, Sledzieski 2022
-- id: doi:10.1101/2022.12.06.519374
-  buttons:
-    - type: source
-      link: https://github.com/samsledje/ConPLex
-
-# Cho 2022
-- id: doi:10.1101/2022.11.30.518537
+# sfGWAS, Cho 2025 (preprint 2022)
+- id: doi:10.1038/s41588-025-02109-1
+  preprint: doi:10.1101/2022.11.30.518537
   buttons:
     - type: source
       link: https://github.com/hhcho/sfgwas
@@ -124,6 +543,9 @@
 
 # Sledzieski 2022
 - id: doi:10.1101/2022.11.03.515084
+  buttons:
+    - type: source
+      link: https://github.com/samsledje/ConPLex
 
 # Sherman 2022
 - id: doi:10.1038/s41587-022-01353-8
@@ -133,9 +555,15 @@
 
 # CryoDRGN2, Zhong 2022
 - id: doi:10.1017/S1431927622005062
+  buttons:
+    - type: source
+      link: https://github.com/ml-struct-bio/cryodrgn
 
 # Singh 2022
 - id: doi:10.1101/2022.06.27.497786
+  buttons:
+    - type: source
+      link: https://github.com/rs239/haystack
 
 # SafeGENIE, Chen 2022
 - id: doi:10.1101/2022.05.20.492837
@@ -178,6 +606,7 @@
 
 # Cryofold, Zhong 2021
 - id: doi:10.48550/arXiv.2107.01331
+  date: 2021-07-02
 
 # ShareNet, Wu 2021
 - id: doi:10.1093/bioinformatics/btab269
@@ -273,7 +702,7 @@
     - Ellen Zhong
     - Bryan Bryson
     - Bonnie Berger
-  publisher: Advances in Neural Information Processing Systems
+  publisher: Adv Neural Inf Process Syst (NeurIPS). 2020;33:9109-9121
   date: 2020-12-12
   link: https://proceedings.neurips.cc/paper/2020/hash/6754e06e46dfa419d5afe3c9781cecad-Abstract.html
   buttons:

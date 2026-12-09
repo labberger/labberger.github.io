@@ -168,7 +168,7 @@ def save_data(path, data):
 
 
 @log_cache
-@cache.memoize(name="manubot", expire=90 * (60 * 60 * 24))
+@cache.memoize(name="manubot-v2", expire=90 * (60 * 60 * 24))
 def cite_with_manubot(_id):
     """
     generate citation data for source id with Manubot
@@ -231,6 +231,27 @@ def cite_with_manubot(_id):
 
     # link
     citation["link"] = get_safe(manubot, "URL", "").strip()
+
+    # extra details for pubmed-style formatting (see pubmed_style.py)
+    def text(key):
+        value = get_safe(manubot, key, "")
+        return str(value[0] if isinstance(value, list) and value else value or "").strip()
+
+    citation["_csl"] = {
+        "authors": [
+            {
+                "family": get_safe(a, "family", ""),
+                "given": get_safe(a, "given", ""),
+                "literal": get_safe(a, "literal", ""),
+            }
+            for a in get_safe(manubot, "author", [])
+        ],
+        "venue": text("container-title-short") or text("journalAbbreviation") or citation["publisher"],
+        "volume": text("volume"),
+        "issue": text("issue"),
+        "pages": text("page") or text("number"),
+        "date": [p for p in get_safe(manubot, "issued.date-parts.0", []) if p],
+    }
 
     # return citation data
     return citation

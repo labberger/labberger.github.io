@@ -7,6 +7,7 @@ from importlib import import_module
 from pathlib import Path
 from dotenv import load_dotenv
 from util import *
+from pubmed_style import format_citation, load_advisees
 
 
 # load environment variables
@@ -116,6 +117,10 @@ log()
 
 log("Generating citations")
 
+# lab members and alumni, to bold when first or second author
+advisees = load_advisees()
+log(f"{len(advisees)} advisee name(s) to bold", 1)
+
 # list of new citations
 citations = []
 
@@ -160,6 +165,15 @@ for index, source in enumerate(sources):
     # ensure date in proper format for correct date sorting
     if get_safe(citation, "date", ""):
         citation["date"] = format_date(get_safe(citation, "date", ""))
+
+    # pubmed-style citation, advisee bolding, preprint/talk/poster label
+    try:
+        citation = format_citation(citation, source, advisees)
+    except Exception as e:
+        print(traceback.format_exc())
+        log(e, 3, "ERROR")
+        error = True
+        citation.pop("_csl", None)
 
     # add new citation to list
     citations.append(citation)
