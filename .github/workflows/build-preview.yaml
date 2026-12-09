@@ -18,7 +18,8 @@ permissions:
 
 jobs:
   build-preview:
-    runs-on: ubuntu-latest
+    # pinned: prebuilt ruby 3.1 isn't available for newer ubuntu-latest images
+    runs-on: ubuntu-24.04
 
     steps:
       # for debugging
@@ -32,7 +33,7 @@ jobs:
 
       - name: Install Ruby packages
         if: github.event.action != 'closed'
-        uses: ruby/setup-ruby@v1.172.0
+        uses: ruby/setup-ruby@v1
         with:
           ruby-version: "3.1"
           bundler-cache: true
