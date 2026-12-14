@@ -2099,3 +2099,31 @@
   plugin: sources.py
   file: sources.yaml
   pmid: '31591578'
+- id: doi:10.1073/pnas.2623381123
+  title: Phenotypic noise drives evolutionary dynamics in adapting populations
+  authors:
+  - Mohanty V
+  - '**Sappington A**'
+  - Shakhnovich EI
+  - Berger B
+  publisher: Proc Natl Acad Sci U S A. 2026 Dec 15;123(50):e2623381123
+  date: '2026-12-11'
+  link: https://doi.org/hcw7vj
+  plugin: sources.py
+  file: sources.yaml
+  pmid: '43171514'
+- id: doi:10.1101/gr.282259.126
+  title: Constrained diffusion as a paradigm for evolution with DiffEvol
+  authors:
+  - '**Lazarev D**'
+  - '**Sappington A**'
+  - Chau G
+  - Neale B
+  - Zhang R
+  - Berger B
+  publisher: Genome Res. 2026 Dec 11:gr.282259.126
+  date: '2026-12-11'
+  link: https://doi.org/hcw7vk
+  plugin: sources.py
+  file: sources.yaml
+  pmid: '43172874'
