@@ -717,3 +717,14 @@
   buttons:
     - type: source
       link: https://cb.csail.mit.edu/cb/topaz/
+
+# ---------------------------------------------------------------------------
+# Proposed by the weekly PubMed check on 2026-12-21. Review before merging:
+# delete entries that don't belong, or add 'remove: true' to never see them again.
+# ---------------------------------------------------------------------------
+
+# Mohanty 2026, Proc Natl Acad Sci U S A: Phenotypic noise drives evolutionary dynamics in adapting populations.
+- id: doi:10.1073/pnas.2623381123
+
+# Lazarev 2026, Genome Res: Constrained diffusion as a paradigm for evolution with DiffEvol.
+- id: doi:10.1101/gr.282259.126
